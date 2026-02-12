@@ -1,0 +1,1001 @@
+Transaction ID,Date,Customer ID,Gender,Age,Product Category,Quantity,Price per Unit,Total Amount,Location,Season,Price per Unit TSH,Total Amount TSH,Is_Holiday,Payment Method,Product Origin
+1,2023-11-24,CUST001,Male,34,Cosmetics & Skin Care,3,50,150,Morogoro,Short Rainy Season (Vuli),125000,375000,0,Cash,Imported
+2,2023-02-27,CUST002,Female,26,Clothing & Mitumba,2,500,1000,Dodoma,Dry Season (Kaskazini),1250000,2500000,0,Card,Second-hand Import
+3,2023-01-13,CUST003,Male,50,Electronics & Appliances,1,30,30,Zanzibar City,Dry Season (Kaskazini),75000,75000,0,Tigo Pesa,Imported
+4,2023-05-21,CUST004,Male,37,Clothing & Mitumba,1,500,500,Mbeya,Long Rainy Season (Masika),1250000,1250000,0,M-Pesa,Second-hand Import
+5,2023-05-06,CUST005,Male,30,Cosmetics & Skin Care,2,50,100,Morogoro,Long Rainy Season (Masika),125000,250000,0,Cash,Local
+6,2023-04-25,CUST006,Female,45,Cosmetics & Skin Care,1,30,30,Tabora,Long Rainy Season (Masika),75000,75000,0,Cash,Local
+7,2023-03-13,CUST007,Male,46,Clothing & Mitumba,2,25,50,Mwanza,Long Rainy Season (Masika),62500,125000,0,Cash,Second-hand Import
+8,2023-02-22,CUST008,Male,30,Electronics & Appliances,4,25,100,Morogoro,Dry Season (Kaskazini),62500,250000,0,Airtel Money,Local
+9,2023-12-13,CUST009,Male,63,Electronics & Appliances,2,300,600,Zanzibar City,Dry Season (Kaskazini),750000,1500000,0,M-Pesa,Imported
+10,2023-10-07,CUST010,Female,52,Clothing & Mitumba,4,50,200,Mbeya,Short Rainy Season (Vuli),125000,500000,0,Tigo Pesa,Second-hand Import
+11,2023-02-14,CUST011,Male,23,Clothing & Mitumba,2,50,100,Dodoma,Dry Season (Kaskazini),125000,250000,0,Cash,Second-hand Import
+12,2023-10-30,CUST012,Male,35,Cosmetics & Skin Care,3,25,75,Zanzibar City,Short Rainy Season (Vuli),62500,187500,0,Card,Local
+13,2023-08-05,CUST013,Male,22,Electronics & Appliances,3,500,1500,Zanzibar City,Cool Dry Season (Kipupwe),1250000,3750000,0,Tigo Pesa,Local
+14,2023-01-17,CUST014,Male,64,Clothing & Mitumba,4,30,120,Mwanza,Dry Season (Kaskazini),75000,300000,0,Cash,Second-hand Import
+15,2023-01-16,CUST015,Female,42,Electronics & Appliances,4,500,2000,Tanga,Dry Season (Kaskazini),1250000,5000000,0,Cash,Imported
+16,2023-02-17,CUST016,Male,19,Clothing & Mitumba,3,500,1500,Mbeya,Dry Season (Kaskazini),1250000,3750000,0,Cash,Second-hand Import
+17,2023-04-22,CUST017,Female,27,Clothing & Mitumba,4,25,100,Arusha,Long Rainy Season (Masika),62500,250000,0,Cash,Second-hand Import
+18,2023-04-30,CUST018,Female,47,Electronics & Appliances,2,25,50,Zanzibar City,Long Rainy Season (Masika),62500,125000,0,M-Pesa,Imported
+19,2023-09-16,CUST019,Female,62,Clothing & Mitumba,2,25,50,Tanga,Short Rainy Season (Vuli),62500,125000,0,M-Pesa,Second-hand Import
+20,2023-11-05,CUST020,Male,22,Clothing & Mitumba,3,300,900,Arusha,Short Rainy Season (Vuli),750000,2250000,0,Cash,Second-hand Import
+21,2023-01-14,CUST021,Female,50,Cosmetics & Skin Care,1,500,500,Mbeya,Dry Season (Kaskazini),1250000,1250000,0,M-Pesa,Imported
+22,2023-10-15,CUST022,Male,18,Clothing & Mitumba,2,50,100,Dar es Salaam,Short Rainy Season (Vuli),125000,250000,0,Cash,Second-hand Import
+23,2023-04-12,CUST023,Female,35,Clothing & Mitumba,4,30,120,Tabora,Long Rainy Season (Masika),75000,300000,0,Cash,Second-hand Import
+24,2023-11-29,CUST024,Female,49,Clothing & Mitumba,1,300,300,Tanga,Short Rainy Season (Vuli),750000,750000,0,Cash,Second-hand Import
+25,2023-12-26,CUST025,Female,64,Cosmetics & Skin Care,1,50,50,Moshi,Dry Season (Kaskazini),125000,125000,1,M-Pesa,Local
+26,2023-10-07,CUST026,Female,28,Electronics & Appliances,2,500,1000,Dar es Salaam,Short Rainy Season (Vuli),1250000,2500000,0,Tigo Pesa,Local
+27,2023-08-03,CUST027,Female,38,Cosmetics & Skin Care,2,25,50,Tabora,Cool Dry Season (Kipupwe),62500,125000,0,Cash,Imported
+28,2023-04-23,CUST028,Female,43,Cosmetics & Skin Care,1,500,500,Mwanza,Long Rainy Season (Masika),1250000,1250000,0,M-Pesa,Local
+29,2023-08-18,CUST029,Female,42,Electronics & Appliances,1,30,30,Morogoro,Cool Dry Season (Kipupwe),75000,75000,0,M-Pesa,Local
+30,2023-10-29,CUST030,Female,39,Cosmetics & Skin Care,3,300,900,Dodoma,Short Rainy Season (Vuli),750000,2250000,0,Cash,Imported
+31,2023-05-23,CUST031,Male,44,Electronics & Appliances,4,300,1200,Moshi,Long Rainy Season (Masika),750000,3000000,0,M-Pesa,Imported
+32,2023-01-04,CUST032,Male,30,Cosmetics & Skin Care,3,30,90,Mwanza,Dry Season (Kaskazini),75000,225000,0,Cash,Local
+33,2023-03-23,CUST033,Female,50,Electronics & Appliances,2,50,100,Mbeya,Long Rainy Season (Masika),125000,250000,0,Cash,Imported
+34,2023-12-24,CUST034,Female,51,Clothing & Mitumba,3,50,150,Mwanza,Dry Season (Kaskazini),125000,375000,0,Airtel Money,Second-hand Import
+35,2023-08-05,CUST035,Female,58,Cosmetics & Skin Care,3,300,900,Morogoro,Cool Dry Season (Kipupwe),750000,2250000,0,Card,Local
+36,2023-06-24,CUST036,Male,52,Cosmetics & Skin Care,3,300,900,Mbeya,Cool Dry Season (Kipupwe),750000,2250000,0,Tigo Pesa,Imported
+37,2023-05-23,CUST037,Female,18,Cosmetics & Skin Care,3,25,75,Moshi,Long Rainy Season (Masika),62500,187500,0,Cash,Local
+38,2023-03-21,CUST038,Male,38,Cosmetics & Skin Care,4,50,200,Morogoro,Long Rainy Season (Masika),125000,500000,0,Cash,Local
+39,2023-04-21,CUST039,Male,23,Clothing & Mitumba,4,30,120,Arusha,Long Rainy Season (Masika),75000,300000,0,M-Pesa,Second-hand Import
+40,2023-06-22,CUST040,Male,45,Cosmetics & Skin Care,1,50,50,Dodoma,Cool Dry Season (Kipupwe),125000,125000,0,M-Pesa,Local
+41,2023-02-22,CUST041,Male,34,Clothing & Mitumba,2,25,50,Moshi,Dry Season (Kaskazini),62500,125000,0,Cash,Second-hand Import
+42,2023-02-17,CUST042,Male,22,Clothing & Mitumba,3,300,900,Arusha,Dry Season (Kaskazini),750000,2250000,0,M-Pesa,Second-hand Import
+43,2023-07-14,CUST043,Female,48,Clothing & Mitumba,1,300,300,Tabora,Cool Dry Season (Kipupwe),750000,750000,0,Cash,Second-hand Import
+44,2023-02-19,CUST044,Female,22,Clothing & Mitumba,1,25,25,Moshi,Dry Season (Kaskazini),62500,62500,0,Airtel Money,Second-hand Import
+45,2023-07-03,CUST045,Female,55,Electronics & Appliances,1,30,30,Tabora,Cool Dry Season (Kipupwe),75000,75000,0,Cash,Imported
+46,2023-06-26,CUST046,Female,20,Electronics & Appliances,4,300,1200,Mbeya,Cool Dry Season (Kipupwe),750000,3000000,0,M-Pesa,Local
+47,2023-11-06,CUST047,Female,40,Cosmetics & Skin Care,3,500,1500,Arusha,Short Rainy Season (Vuli),1250000,3750000,0,Cash,Local
+48,2023-05-16,CUST048,Male,54,Electronics & Appliances,3,300,900,Dodoma,Long Rainy Season (Masika),750000,2250000,0,M-Pesa,Imported
+49,2023-01-23,CUST049,Female,54,Electronics & Appliances,2,500,1000,Morogoro,Dry Season (Kaskazini),1250000,2500000,0,M-Pesa,Local
+50,2023-08-24,CUST050,Female,27,Cosmetics & Skin Care,3,25,75,Zanzibar City,Cool Dry Season (Kipupwe),62500,187500,0,Cash,Imported
+51,2023-10-02,CUST051,Male,27,Cosmetics & Skin Care,3,25,75,Mwanza,Short Rainy Season (Vuli),62500,187500,0,Card,Imported
+52,2023-03-05,CUST052,Female,36,Cosmetics & Skin Care,1,300,300,Dar es Salaam,Long Rainy Season (Masika),750000,750000,0,Tigo Pesa,Imported
+53,2023-07-13,CUST053,Male,34,Electronics & Appliances,2,50,100,Dodoma,Cool Dry Season (Kipupwe),125000,250000,0,Airtel Money,Imported
+54,2023-02-10,CUST054,Female,38,Electronics & Appliances,3,500,1500,Arusha,Dry Season (Kaskazini),1250000,3750000,0,Airtel Money,Imported
+55,2023-10-10,CUST055,Male,31,Cosmetics & Skin Care,4,30,120,Zanzibar City,Short Rainy Season (Vuli),75000,300000,0,M-Pesa,Local
+56,2023-05-31,CUST056,Female,26,Clothing & Mitumba,3,300,900,Dodoma,Long Rainy Season (Masika),750000,2250000,0,Airtel Money,Second-hand Import
+57,2023-11-18,CUST057,Female,63,Cosmetics & Skin Care,1,30,30,Arusha,Short Rainy Season (Vuli),75000,75000,0,Cash,Imported
+58,2023-11-13,CUST058,Male,18,Clothing & Mitumba,4,300,1200,Tanga,Short Rainy Season (Vuli),750000,3000000,0,Cash,Second-hand Import
+59,2023-07-05,CUST059,Male,62,Clothing & Mitumba,1,50,50,Tanga,Cool Dry Season (Kipupwe),125000,125000,0,Cash,Second-hand Import
+60,2023-10-23,CUST060,Male,30,Cosmetics & Skin Care,3,50,150,Tabora,Short Rainy Season (Vuli),125000,375000,0,Cash,Local
+61,2023-04-09,CUST061,Male,21,Cosmetics & Skin Care,4,50,200,Dodoma,Long Rainy Season (Masika),125000,500000,0,Cash,Imported
+62,2023-12-27,CUST062,Male,18,Cosmetics & Skin Care,2,50,100,Tanga,Dry Season (Kaskazini),125000,250000,0,Cash,Imported
+63,2023-02-05,CUST063,Male,57,Electronics & Appliances,2,25,50,Arusha,Dry Season (Kaskazini),62500,125000,0,Tigo Pesa,Imported
+64,2023-01-24,CUST064,Male,49,Clothing & Mitumba,4,25,100,Tabora,Dry Season (Kaskazini),62500,250000,0,Cash,Second-hand Import
+65,2023-12-05,CUST065,Male,51,Electronics & Appliances,4,500,2000,Arusha,Dry Season (Kaskazini),1250000,5000000,0,Cash,Imported
+66,2023-04-27,CUST066,Female,45,Electronics & Appliances,1,30,30,Tabora,Long Rainy Season (Masika),75000,75000,0,M-Pesa,Imported
+67,2023-05-29,CUST067,Female,48,Cosmetics & Skin Care,4,300,1200,Dodoma,Long Rainy Season (Masika),750000,3000000,0,Cash,Local
+68,2023-02-10,CUST068,Male,25,Electronics & Appliances,1,300,300,Zanzibar City,Dry Season (Kaskazini),750000,750000,0,Tigo Pesa,Local
+69,2023-04-30,CUST069,Female,56,Cosmetics & Skin Care,3,25,75,Morogoro,Long Rainy Season (Masika),62500,187500,0,Cash,Local
+70,2023-02-21,CUST070,Female,43,Clothing & Mitumba,1,300,300,Moshi,Dry Season (Kaskazini),750000,750000,0,Card,Second-hand Import
+71,2023-07-14,CUST071,Female,51,Cosmetics & Skin Care,4,25,100,Zanzibar City,Cool Dry Season (Kipupwe),62500,250000,0,Tigo Pesa,Imported
+72,2023-05-23,CUST072,Female,20,Electronics & Appliances,4,500,2000,Mbeya,Long Rainy Season (Masika),1250000,5000000,0,Cash,Imported
+73,2023-08-21,CUST073,Male,29,Electronics & Appliances,3,30,90,Arusha,Cool Dry Season (Kipupwe),75000,225000,0,Cash,Local
+74,2023-11-22,CUST074,Female,18,Cosmetics & Skin Care,4,500,2000,Mbeya,Short Rainy Season (Vuli),1250000,5000000,0,Tigo Pesa,Imported
+75,2023-07-06,CUST075,Male,61,Cosmetics & Skin Care,4,50,200,Zanzibar City,Cool Dry Season (Kipupwe),125000,500000,0,Tigo Pesa,Local
+76,2023-03-25,CUST076,Female,22,Electronics & Appliances,2,50,100,Tabora,Long Rainy Season (Masika),125000,250000,0,Tigo Pesa,Imported
+77,2023-07-09,CUST077,Female,47,Clothing & Mitumba,2,50,100,Moshi,Cool Dry Season (Kipupwe),125000,250000,0,Tigo Pesa,Second-hand Import
+78,2023-07-01,CUST078,Female,47,Clothing & Mitumba,3,500,1500,Moshi,Cool Dry Season (Kipupwe),1250000,3750000,0,Cash,Second-hand Import
+79,2023-04-18,CUST079,Male,34,Cosmetics & Skin Care,1,300,300,Dar es Salaam,Long Rainy Season (Masika),750000,750000,0,Cash,Local
+80,2023-12-10,CUST080,Female,64,Clothing & Mitumba,2,30,60,Moshi,Dry Season (Kaskazini),75000,150000,0,Cash,Second-hand Import
+81,2023-05-17,CUST081,Male,40,Electronics & Appliances,1,50,50,Morogoro,Long Rainy Season (Masika),125000,125000,0,Airtel Money,Imported
+82,2023-12-26,CUST082,Female,32,Cosmetics & Skin Care,4,50,200,Moshi,Dry Season (Kaskazini),125000,500000,1,M-Pesa,Local
+83,2023-12-16,CUST083,Male,54,Electronics & Appliances,2,50,100,Zanzibar City,Dry Season (Kaskazini),125000,250000,0,Cash,Imported
+84,2023-11-28,CUST084,Female,38,Electronics & Appliances,3,30,90,Dar es Salaam,Short Rainy Season (Vuli),75000,225000,0,Cash,Imported
+85,2023-02-06,CUST085,Male,31,Clothing & Mitumba,3,50,150,Zanzibar City,Dry Season (Kaskazini),125000,375000,0,Cash,Second-hand Import
+86,2023-11-08,CUST086,Male,19,Cosmetics & Skin Care,3,30,90,Zanzibar City,Short Rainy Season (Vuli),75000,225000,0,Cash,Imported
+87,2023-11-22,CUST087,Female,28,Cosmetics & Skin Care,2,50,100,Mwanza,Short Rainy Season (Vuli),125000,250000,0,Tigo Pesa,Imported
+88,2023-03-29,CUST088,Male,56,Clothing & Mitumba,1,500,500,Dar es Salaam,Long Rainy Season (Masika),1250000,1250000,0,M-Pesa,Second-hand Import
+89,2023-10-01,CUST089,Female,55,Electronics & Appliances,4,500,2000,Zanzibar City,Short Rainy Season (Vuli),1250000,5000000,0,Airtel Money,Imported
+90,2023-05-06,CUST090,Female,51,Electronics & Appliances,1,30,30,Mwanza,Long Rainy Season (Masika),75000,75000,0,M-Pesa,Local
+91,2023-03-25,CUST091,Female,55,Electronics & Appliances,1,500,500,Mwanza,Long Rainy Season (Masika),1250000,1250000,0,Cash,Local
+92,2023-08-25,CUST092,Female,51,Electronics & Appliances,4,30,120,Dar es Salaam,Cool Dry Season (Kipupwe),75000,300000,0,Tigo Pesa,Imported
+93,2023-07-14,CUST093,Female,35,Cosmetics & Skin Care,4,500,2000,Mbeya,Cool Dry Season (Kipupwe),1250000,5000000,0,Tigo Pesa,Imported
+94,2023-05-19,CUST094,Female,47,Cosmetics & Skin Care,2,500,1000,Tabora,Long Rainy Season (Masika),1250000,2500000,0,M-Pesa,Imported
+95,2023-11-24,CUST095,Female,32,Clothing & Mitumba,2,30,60,Morogoro,Short Rainy Season (Vuli),75000,150000,0,Tigo Pesa,Second-hand Import
+96,2023-12-19,CUST096,Female,44,Clothing & Mitumba,2,300,600,Tabora,Dry Season (Kaskazini),750000,1500000,0,M-Pesa,Second-hand Import
+97,2023-10-13,CUST097,Female,51,Cosmetics & Skin Care,2,500,1000,Moshi,Short Rainy Season (Vuli),1250000,2500000,0,M-Pesa,Local
+98,2023-04-23,CUST098,Female,55,Cosmetics & Skin Care,2,50,100,Morogoro,Long Rainy Season (Masika),125000,250000,0,M-Pesa,Imported
+99,2023-12-17,CUST099,Female,50,Electronics & Appliances,4,300,1200,Moshi,Dry Season (Kaskazini),750000,3000000,0,Cash,Imported
+100,2023-06-16,CUST100,Male,41,Electronics & Appliances,1,30,30,Zanzibar City,Cool Dry Season (Kipupwe),75000,75000,0,Cash,Imported
+101,2023-01-29,CUST101,Male,32,Clothing & Mitumba,2,300,600,Arusha,Dry Season (Kaskazini),750000,1500000,0,Cash,Second-hand Import
+102,2023-04-28,CUST102,Female,47,Cosmetics & Skin Care,2,25,50,Dar es Salaam,Long Rainy Season (Masika),62500,125000,0,M-Pesa,Imported
+103,2023-01-17,CUST103,Female,59,Clothing & Mitumba,1,25,25,Morogoro,Dry Season (Kaskazini),62500,62500,0,Cash,Second-hand Import
+104,2023-06-11,CUST104,Female,34,Cosmetics & Skin Care,2,500,1000,Morogoro,Cool Dry Season (Kipupwe),1250000,2500000,0,M-Pesa,Imported
+105,2023-07-25,CUST105,Female,22,Electronics & Appliances,1,500,500,Zanzibar City,Cool Dry Season (Kipupwe),1250000,1250000,0,Airtel Money,Imported
+106,2023-05-18,CUST106,Female,46,Clothing & Mitumba,1,50,50,Mbeya,Long Rainy Season (Masika),125000,125000,0,Cash,Second-hand Import
+107,2023-02-03,CUST107,Female,21,Clothing & Mitumba,4,300,1200,Mwanza,Dry Season (Kaskazini),750000,3000000,0,M-Pesa,Second-hand Import
+108,2023-04-19,CUST108,Female,27,Cosmetics & Skin Care,3,25,75,Zanzibar City,Long Rainy Season (Masika),62500,187500,0,Tigo Pesa,Imported
+109,2023-10-18,CUST109,Female,34,Electronics & Appliances,4,500,2000,Tanga,Short Rainy Season (Vuli),1250000,5000000,0,Cash,Imported
+110,2023-06-11,CUST110,Male,27,Clothing & Mitumba,3,300,900,Mwanza,Cool Dry Season (Kipupwe),750000,2250000,0,Cash,Second-hand Import
+111,2023-04-19,CUST111,Female,34,Electronics & Appliances,3,500,1500,Dar es Salaam,Long Rainy Season (Masika),1250000,3750000,0,Cash,Local
+112,2023-12-02,CUST112,Male,37,Clothing & Mitumba,3,500,1500,Mwanza,Dry Season (Kaskazini),1250000,3750000,0,Cash,Second-hand Import
+113,2023-09-13,CUST113,Female,41,Electronics & Appliances,2,25,50,Mbeya,Short Rainy Season (Vuli),62500,125000,0,Airtel Money,Imported
+114,2023-07-22,CUST114,Female,22,Cosmetics & Skin Care,4,25,100,Mwanza,Cool Dry Season (Kipupwe),62500,250000,0,Tigo Pesa,Imported
+115,2023-11-26,CUST115,Male,51,Clothing & Mitumba,3,500,1500,Dar es Salaam,Short Rainy Season (Vuli),1250000,3750000,0,M-Pesa,Second-hand Import
+116,2023-08-23,CUST116,Female,23,Clothing & Mitumba,1,30,30,Mbeya,Cool Dry Season (Kipupwe),75000,75000,0,Airtel Money,Second-hand Import
+117,2023-03-15,CUST117,Male,19,Electronics & Appliances,2,500,1000,Tabora,Long Rainy Season (Masika),1250000,2500000,0,Tigo Pesa,Imported
+118,2023-05-16,CUST118,Female,30,Electronics & Appliances,4,500,2000,Morogoro,Long Rainy Season (Masika),1250000,5000000,0,Cash,Imported
+119,2023-03-13,CUST119,Female,60,Clothing & Mitumba,3,50,150,Morogoro,Long Rainy Season (Masika),125000,375000,0,Airtel Money,Second-hand Import
+120,2023-05-07,CUST120,Male,60,Cosmetics & Skin Care,1,50,50,Moshi,Long Rainy Season (Masika),125000,125000,0,M-Pesa,Local
+121,2023-10-15,CUST121,Female,28,Electronics & Appliances,4,50,200,Tabora,Short Rainy Season (Vuli),125000,500000,0,Tigo Pesa,Imported
+122,2023-10-03,CUST122,Male,64,Electronics & Appliances,4,30,120,Tabora,Short Rainy Season (Vuli),75000,300000,0,Airtel Money,Imported
+123,2023-05-15,CUST123,Female,40,Electronics & Appliances,2,30,60,Mwanza,Long Rainy Season (Masika),75000,150000,0,Cash,Imported
+124,2023-10-27,CUST124,Male,33,Clothing & Mitumba,4,500,2000,Morogoro,Short Rainy Season (Vuli),1250000,5000000,0,Cash,Second-hand Import
+125,2023-08-08,CUST125,Male,48,Clothing & Mitumba,2,50,100,Dar es Salaam,Cool Dry Season (Kipupwe),125000,250000,0,Cash,Second-hand Import
+126,2023-10-26,CUST126,Female,28,Clothing & Mitumba,3,30,90,Dodoma,Short Rainy Season (Vuli),75000,225000,0,M-Pesa,Second-hand Import
+127,2023-07-24,CUST127,Female,33,Clothing & Mitumba,2,25,50,Dodoma,Cool Dry Season (Kipupwe),62500,125000,0,Tigo Pesa,Second-hand Import
+128,2023-07-05,CUST128,Male,25,Cosmetics & Skin Care,1,500,500,Mbeya,Cool Dry Season (Kipupwe),1250000,1250000,0,Airtel Money,Local
+129,2023-04-23,CUST129,Female,21,Cosmetics & Skin Care,2,300,600,Morogoro,Long Rainy Season (Masika),750000,1500000,0,Cash,Local
+130,2023-03-12,CUST130,Female,57,Clothing & Mitumba,1,500,500,Morogoro,Long Rainy Season (Masika),1250000,1250000,0,M-Pesa,Second-hand Import
+131,2023-09-18,CUST131,Female,21,Cosmetics & Skin Care,2,300,600,Dodoma,Short Rainy Season (Vuli),750000,1500000,0,M-Pesa,Imported
+132,2023-09-10,CUST132,Male,42,Electronics & Appliances,4,50,200,Morogoro,Short Rainy Season (Vuli),125000,500000,0,Cash,Imported
+133,2023-02-16,CUST133,Male,20,Electronics & Appliances,3,300,900,Mwanza,Dry Season (Kaskazini),750000,2250000,0,Cash,Imported
+134,2023-01-25,CUST134,Male,49,Electronics & Appliances,1,50,50,Tanga,Dry Season (Kaskazini),125000,125000,0,Cash,Local
+135,2023-02-26,CUST135,Male,20,Clothing & Mitumba,2,25,50,Arusha,Dry Season (Kaskazini),62500,125000,0,Airtel Money,Second-hand Import
+136,2023-03-20,CUST136,Male,44,Electronics & Appliances,2,300,600,Tabora,Long Rainy Season (Masika),750000,1500000,0,Cash,Imported
+137,2023-11-18,CUST137,Male,46,Cosmetics & Skin Care,2,500,1000,Moshi,Short Rainy Season (Vuli),1250000,2500000,0,M-Pesa,Local
+138,2023-03-23,CUST138,Male,49,Clothing & Mitumba,4,50,200,Mbeya,Long Rainy Season (Masika),125000,500000,0,Tigo Pesa,Second-hand Import
+139,2023-12-15,CUST139,Male,36,Cosmetics & Skin Care,4,500,2000,Tanga,Dry Season (Kaskazini),1250000,5000000,0,Cash,Local
+140,2023-08-05,CUST140,Male,38,Electronics & Appliances,1,30,30,Dodoma,Cool Dry Season (Kipupwe),75000,75000,0,Card,Imported
+141,2023-11-02,CUST141,Female,22,Electronics & Appliances,1,50,50,Tabora,Short Rainy Season (Vuli),125000,125000,0,Card,Imported
+142,2023-02-02,CUST142,Male,35,Electronics & Appliances,4,300,1200,Morogoro,Dry Season (Kaskazini),750000,3000000,0,Cash,Imported
+143,2023-07-17,CUST143,Female,45,Clothing & Mitumba,1,50,50,Moshi,Cool Dry Season (Kipupwe),125000,125000,0,M-Pesa,Second-hand Import
+144,2023-07-15,CUST144,Female,59,Cosmetics & Skin Care,3,500,1500,Morogoro,Cool Dry Season (Kipupwe),1250000,3750000,0,Cash,Imported
+145,2023-11-02,CUST145,Female,39,Clothing & Mitumba,3,25,75,Dar es Salaam,Short Rainy Season (Vuli),62500,187500,0,Cash,Second-hand Import
+146,2023-08-28,CUST146,Male,38,Clothing & Mitumba,4,50,200,Dar es Salaam,Cool Dry Season (Kipupwe),125000,500000,0,Cash,Second-hand Import
+147,2023-09-28,CUST147,Male,23,Electronics & Appliances,1,300,300,Moshi,Short Rainy Season (Vuli),750000,750000,0,M-Pesa,Imported
+148,2023-05-09,CUST148,Male,18,Clothing & Mitumba,2,30,60,Moshi,Long Rainy Season (Masika),75000,150000,0,M-Pesa,Second-hand Import
+149,2023-10-11,CUST149,Male,22,Clothing & Mitumba,3,25,75,Dodoma,Short Rainy Season (Vuli),62500,187500,0,Cash,Second-hand Import
+150,2023-01-06,CUST150,Female,58,Electronics & Appliances,4,30,120,Moshi,Dry Season (Kaskazini),75000,300000,0,Cash,Imported
+151,2023-12-15,CUST151,Male,29,Clothing & Mitumba,1,50,50,Mwanza,Dry Season (Kaskazini),125000,125000,0,Airtel Money,Second-hand Import
+152,2023-02-28,CUST152,Male,43,Electronics & Appliances,4,500,2000,Morogoro,Dry Season (Kaskazini),1250000,5000000,0,Cash,Imported
+153,2023-12-16,CUST153,Male,63,Electronics & Appliances,2,500,1000,Tanga,Dry Season (Kaskazini),1250000,2500000,0,Cash,Imported
+154,2023-10-02,CUST154,Male,51,Electronics & Appliances,3,300,900,Zanzibar City,Short Rainy Season (Vuli),750000,2250000,0,M-Pesa,Imported
+155,2023-05-17,CUST155,Male,31,Electronics & Appliances,4,500,2000,Moshi,Long Rainy Season (Masika),1250000,5000000,0,Card,Local
+156,2023-11-25,CUST156,Female,43,Clothing & Mitumba,4,25,100,Mbeya,Short Rainy Season (Vuli),62500,250000,0,Cash,Second-hand Import
+157,2023-06-24,CUST157,Male,62,Electronics & Appliances,4,500,2000,Dar es Salaam,Cool Dry Season (Kipupwe),1250000,5000000,0,M-Pesa,Local
+158,2023-02-27,CUST158,Female,44,Electronics & Appliances,2,300,600,Mwanza,Dry Season (Kaskazini),750000,1500000,0,Tigo Pesa,Local
+159,2023-05-31,CUST159,Male,26,Clothing & Mitumba,4,50,200,Tabora,Long Rainy Season (Masika),125000,500000,0,Cash,Second-hand Import
+160,2023-08-11,CUST160,Female,43,Clothing & Mitumba,2,50,100,Zanzibar City,Cool Dry Season (Kipupwe),125000,250000,0,Tigo Pesa,Second-hand Import
+161,2023-03-22,CUST161,Male,64,Cosmetics & Skin Care,2,500,1000,Tanga,Long Rainy Season (Masika),1250000,2500000,0,Cash,Local
+162,2023-08-21,CUST162,Male,39,Clothing & Mitumba,2,30,60,Zanzibar City,Cool Dry Season (Kipupwe),75000,150000,0,M-Pesa,Second-hand Import
+163,2023-01-02,CUST163,Female,64,Clothing & Mitumba,3,50,150,Moshi,Dry Season (Kaskazini),125000,375000,0,M-Pesa,Second-hand Import
+164,2023-05-15,CUST164,Female,47,Cosmetics & Skin Care,3,500,1500,Dodoma,Long Rainy Season (Masika),1250000,3750000,0,M-Pesa,Imported
+165,2023-09-14,CUST165,Female,60,Clothing & Mitumba,4,300,1200,Dar es Salaam,Short Rainy Season (Vuli),750000,3000000,0,Cash,Second-hand Import
+166,2023-04-02,CUST166,Male,34,Clothing & Mitumba,4,500,2000,Dar es Salaam,Long Rainy Season (Masika),1250000,5000000,0,Tigo Pesa,Second-hand Import
+167,2023-09-17,CUST167,Female,43,Clothing & Mitumba,3,50,150,Tabora,Short Rainy Season (Vuli),125000,375000,0,Cash,Second-hand Import
+168,2023-02-24,CUST168,Male,53,Clothing & Mitumba,1,300,300,Dodoma,Dry Season (Kaskazini),750000,750000,0,Cash,Second-hand Import
+169,2023-11-17,CUST169,Male,18,Cosmetics & Skin Care,3,500,1500,Morogoro,Short Rainy Season (Vuli),1250000,3750000,0,Cash,Imported
+170,2023-06-02,CUST170,Female,25,Clothing & Mitumba,2,25,50,Arusha,Cool Dry Season (Kipupwe),62500,125000,0,M-Pesa,Second-hand Import
+171,2023-11-24,CUST171,Female,52,Clothing & Mitumba,3,300,900,Mwanza,Short Rainy Season (Vuli),750000,2250000,0,M-Pesa,Second-hand Import
+172,2023-09-17,CUST172,Male,32,Cosmetics & Skin Care,2,25,50,Dar es Salaam,Short Rainy Season (Vuli),62500,125000,0,Cash,Local
+173,2023-11-08,CUST173,Male,64,Electronics & Appliances,4,30,120,Mbeya,Short Rainy Season (Vuli),75000,300000,0,M-Pesa,Imported
+174,2023-04-12,CUST174,Female,39,Cosmetics & Skin Care,1,300,300,Dar es Salaam,Long Rainy Season (Masika),750000,750000,0,Cash,Imported
+175,2023-03-20,CUST175,Female,31,Electronics & Appliances,4,25,100,Zanzibar City,Long Rainy Season (Masika),62500,250000,0,M-Pesa,Local
+176,2023-07-11,CUST176,Female,43,Cosmetics & Skin Care,2,50,100,Dar es Salaam,Cool Dry Season (Kipupwe),125000,250000,0,Cash,Imported
+177,2023-03-24,CUST177,Male,45,Cosmetics & Skin Care,2,50,100,Dar es Salaam,Long Rainy Season (Masika),125000,250000,0,M-Pesa,Imported
+178,2023-10-04,CUST178,Male,40,Clothing & Mitumba,2,30,60,Arusha,Short Rainy Season (Vuli),75000,150000,0,Cash,Second-hand Import
+179,2023-09-29,CUST179,Male,31,Electronics & Appliances,1,300,300,Arusha,Short Rainy Season (Vuli),750000,750000,0,Airtel Money,Imported
+180,2023-01-01,CUST180,Male,41,Clothing & Mitumba,3,300,900,Tanga,Dry Season (Kaskazini),750000,2250000,1,Cash,Second-hand Import
+181,2023-11-03,CUST181,Male,19,Electronics & Appliances,4,300,1200,Morogoro,Short Rainy Season (Vuli),750000,3000000,0,Cash,Imported
+182,2023-06-15,CUST182,Male,62,Cosmetics & Skin Care,4,30,120,Mbeya,Cool Dry Season (Kipupwe),75000,300000,0,Cash,Imported
+183,2023-09-08,CUST183,Female,43,Cosmetics & Skin Care,3,300,900,Dar es Salaam,Short Rainy Season (Vuli),750000,2250000,0,Airtel Money,Imported
+184,2023-01-10,CUST184,Male,31,Electronics & Appliances,4,50,200,Dar es Salaam,Dry Season (Kaskazini),125000,500000,0,Airtel Money,Local
+185,2023-02-27,CUST185,Male,24,Clothing & Mitumba,1,25,25,Mwanza,Dry Season (Kaskazini),62500,62500,0,Cash,Second-hand Import
+186,2023-07-05,CUST186,Male,20,Clothing & Mitumba,4,50,200,Arusha,Cool Dry Season (Kipupwe),125000,500000,0,M-Pesa,Second-hand Import
+187,2023-06-07,CUST187,Female,64,Clothing & Mitumba,2,50,100,Mbeya,Cool Dry Season (Kipupwe),125000,250000,0,Tigo Pesa,Second-hand Import
+188,2023-05-03,CUST188,Male,40,Clothing & Mitumba,3,25,75,Tabora,Long Rainy Season (Masika),62500,187500,0,M-Pesa,Second-hand Import
+189,2023-01-30,CUST189,Male,63,Cosmetics & Skin Care,1,50,50,Tanga,Dry Season (Kaskazini),125000,125000,0,M-Pesa,Imported
+190,2023-05-04,CUST190,Female,60,Cosmetics & Skin Care,3,30,90,Morogoro,Long Rainy Season (Masika),75000,225000,0,Cash,Imported
+191,2023-10-18,CUST191,Male,64,Cosmetics & Skin Care,1,25,25,Dodoma,Short Rainy Season (Vuli),62500,62500,0,Cash,Local
+192,2023-02-10,CUST192,Male,62,Cosmetics & Skin Care,2,50,100,Morogoro,Dry Season (Kaskazini),125000,250000,0,Airtel Money,Local
+193,2023-02-13,CUST193,Male,35,Cosmetics & Skin Care,3,500,1500,Zanzibar City,Dry Season (Kaskazini),1250000,3750000,0,Airtel Money,Local
+194,2023-09-06,CUST194,Male,55,Clothing & Mitumba,4,50,200,Dar es Salaam,Short Rainy Season (Vuli),125000,500000,0,M-Pesa,Second-hand Import
+195,2023-02-05,CUST195,Male,52,Clothing & Mitumba,1,30,30,Tanga,Dry Season (Kaskazini),75000,75000,0,Cash,Second-hand Import
+196,2023-09-30,CUST196,Female,32,Clothing & Mitumba,3,300,900,Zanzibar City,Short Rainy Season (Vuli),750000,2250000,0,Cash,Second-hand Import
+197,2023-03-06,CUST197,Female,42,Clothing & Mitumba,4,50,200,Mbeya,Long Rainy Season (Masika),125000,500000,0,Tigo Pesa,Second-hand Import
+198,2023-03-07,CUST198,Female,54,Cosmetics & Skin Care,3,300,900,Dodoma,Long Rainy Season (Masika),750000,2250000,0,Airtel Money,Local
+199,2023-12-04,CUST199,Male,45,Cosmetics & Skin Care,3,500,1500,Arusha,Dry Season (Kaskazini),1250000,3750000,0,Airtel Money,Local
+200,2023-09-01,CUST200,Male,27,Cosmetics & Skin Care,3,50,150,Tanga,Short Rainy Season (Vuli),125000,375000,0,Tigo Pesa,Imported
+201,2023-10-09,CUST201,Male,56,Electronics & Appliances,1,25,25,Tanga,Short Rainy Season (Vuli),62500,62500,0,M-Pesa,Imported
+202,2023-03-26,CUST202,Female,34,Clothing & Mitumba,4,300,1200,Dar es Salaam,Long Rainy Season (Masika),750000,3000000,0,Cash,Second-hand Import
+203,2023-05-16,CUST203,Male,56,Clothing & Mitumba,2,500,1000,Moshi,Long Rainy Season (Masika),1250000,2500000,0,Cash,Second-hand Import
+204,2023-09-28,CUST204,Male,39,Cosmetics & Skin Care,1,25,25,Tanga,Short Rainy Season (Vuli),62500,62500,0,Airtel Money,Imported
+205,2023-11-07,CUST205,Female,43,Clothing & Mitumba,1,25,25,Mwanza,Short Rainy Season (Vuli),62500,62500,0,M-Pesa,Second-hand Import
+206,2023-08-05,CUST206,Male,61,Clothing & Mitumba,1,25,25,Dodoma,Cool Dry Season (Kipupwe),62500,62500,0,Cash,Second-hand Import
+207,2023-04-19,CUST207,Female,42,Cosmetics & Skin Care,2,25,50,Dodoma,Long Rainy Season (Masika),62500,125000,0,Cash,Imported
+208,2023-10-04,CUST208,Female,34,Electronics & Appliances,4,50,200,Mwanza,Short Rainy Season (Vuli),125000,500000,0,M-Pesa,Imported
+209,2023-12-20,CUST209,Female,30,Electronics & Appliances,4,50,200,Tabora,Dry Season (Kaskazini),125000,500000,0,Cash,Imported
+210,2023-04-13,CUST210,Male,37,Electronics & Appliances,4,50,200,Mwanza,Long Rainy Season (Masika),125000,500000,0,Cash,Imported
+211,2024-01-01,CUST211,Male,42,Cosmetics & Skin Care,3,500,1500,Mwanza,Dry Season (Kaskazini),1250000,3750000,1,M-Pesa,Imported
+212,2023-06-09,CUST212,Male,21,Clothing & Mitumba,3,500,1500,Dodoma,Cool Dry Season (Kipupwe),1250000,3750000,0,M-Pesa,Second-hand Import
+213,2023-07-24,CUST213,Male,27,Cosmetics & Skin Care,3,500,1500,Morogoro,Cool Dry Season (Kipupwe),1250000,3750000,0,M-Pesa,Imported
+214,2023-12-10,CUST214,Male,20,Cosmetics & Skin Care,2,30,60,Dodoma,Dry Season (Kaskazini),75000,150000,0,Cash,Local
+215,2023-11-29,CUST215,Male,58,Clothing & Mitumba,3,500,1500,Moshi,Short Rainy Season (Vuli),1250000,3750000,0,Tigo Pesa,Second-hand Import
+216,2023-07-11,CUST216,Male,62,Electronics & Appliances,2,50,100,Dar es Salaam,Cool Dry Season (Kipupwe),125000,250000,0,Cash,Imported
+217,2023-08-13,CUST217,Female,35,Electronics & Appliances,4,50,200,Zanzibar City,Cool Dry Season (Kipupwe),125000,500000,0,Cash,Local
+218,2023-09-22,CUST218,Male,64,Cosmetics & Skin Care,3,30,90,Morogoro,Short Rainy Season (Vuli),75000,225000,0,Tigo Pesa,Imported
+219,2023-08-20,CUST219,Female,53,Electronics & Appliances,3,30,90,Arusha,Cool Dry Season (Kipupwe),75000,225000,0,M-Pesa,Imported
+220,2023-03-03,CUST220,Male,64,Cosmetics & Skin Care,1,500,500,Zanzibar City,Long Rainy Season (Masika),1250000,1250000,0,Tigo Pesa,Imported
+221,2023-05-07,CUST221,Male,39,Cosmetics & Skin Care,2,300,600,Dar es Salaam,Long Rainy Season (Masika),750000,1500000,0,M-Pesa,Local
+222,2023-04-26,CUST222,Male,51,Clothing & Mitumba,4,30,120,Moshi,Long Rainy Season (Masika),75000,300000,1,M-Pesa,Second-hand Import
+223,2023-02-02,CUST223,Female,64,Clothing & Mitumba,1,25,25,Moshi,Dry Season (Kaskazini),62500,62500,0,Cash,Second-hand Import
+224,2023-06-23,CUST224,Female,25,Clothing & Mitumba,1,50,50,Arusha,Cool Dry Season (Kipupwe),125000,125000,0,Cash,Second-hand Import
+225,2023-01-11,CUST225,Female,57,Cosmetics & Skin Care,4,25,100,Morogoro,Dry Season (Kaskazini),62500,250000,0,Cash,Imported
+226,2023-10-29,CUST226,Female,61,Clothing & Mitumba,1,50,50,Tabora,Short Rainy Season (Vuli),125000,125000,0,Cash,Second-hand Import
+227,2023-10-11,CUST227,Male,36,Electronics & Appliances,2,50,100,Mwanza,Short Rainy Season (Vuli),125000,250000,0,Card,Imported
+228,2023-04-28,CUST228,Female,59,Electronics & Appliances,2,30,60,Morogoro,Long Rainy Season (Masika),75000,150000,0,Cash,Imported
+229,2023-10-29,CUST229,Male,58,Cosmetics & Skin Care,3,30,90,Tabora,Short Rainy Season (Vuli),75000,225000,0,Airtel Money,Imported
+230,2023-04-23,CUST230,Male,54,Cosmetics & Skin Care,1,25,25,Moshi,Long Rainy Season (Masika),62500,62500,0,M-Pesa,Local
+231,2023-01-04,CUST231,Female,23,Clothing & Mitumba,3,50,150,Dodoma,Dry Season (Kaskazini),125000,375000,0,Tigo Pesa,Second-hand Import
+232,2023-02-06,CUST232,Female,43,Cosmetics & Skin Care,1,25,25,Dar es Salaam,Dry Season (Kaskazini),62500,62500,0,M-Pesa,Local
+233,2023-12-29,CUST233,Female,51,Cosmetics & Skin Care,2,300,600,Arusha,Dry Season (Kaskazini),750000,1500000,0,M-Pesa,Local
+234,2023-11-20,CUST234,Female,62,Electronics & Appliances,2,25,50,Dar es Salaam,Short Rainy Season (Vuli),62500,125000,0,M-Pesa,Local
+235,2023-01-31,CUST235,Female,23,Electronics & Appliances,2,500,1000,Mbeya,Dry Season (Kaskazini),1250000,2500000,0,Cash,Local
+236,2023-04-28,CUST236,Female,54,Clothing & Mitumba,1,25,25,Mbeya,Long Rainy Season (Masika),62500,62500,0,Tigo Pesa,Second-hand Import
+237,2023-02-04,CUST237,Female,50,Cosmetics & Skin Care,2,500,1000,Morogoro,Dry Season (Kaskazini),1250000,2500000,0,Cash,Local
+238,2023-01-17,CUST238,Female,39,Cosmetics & Skin Care,1,500,500,Moshi,Dry Season (Kaskazini),1250000,1250000,0,Cash,Local
+239,2023-06-19,CUST239,Male,38,Electronics & Appliances,3,500,1500,Moshi,Cool Dry Season (Kipupwe),1250000,3750000,0,M-Pesa,Imported
+240,2023-02-06,CUST240,Female,23,Cosmetics & Skin Care,1,300,300,Mwanza,Dry Season (Kaskazini),750000,750000,0,Cash,Local
+241,2023-09-21,CUST241,Female,23,Electronics & Appliances,3,25,75,Mwanza,Short Rainy Season (Vuli),62500,187500,0,Airtel Money,Imported
+242,2023-05-02,CUST242,Male,21,Clothing & Mitumba,1,25,25,Mwanza,Long Rainy Season (Masika),62500,62500,0,Card,Second-hand Import
+243,2023-05-23,CUST243,Female,47,Electronics & Appliances,3,300,900,Dodoma,Long Rainy Season (Masika),750000,2250000,0,Airtel Money,Imported
+244,2023-12-09,CUST244,Male,28,Cosmetics & Skin Care,2,50,100,Zanzibar City,Dry Season (Kaskazini),125000,250000,1,Cash,Imported
+245,2023-09-06,CUST245,Male,47,Clothing & Mitumba,3,30,90,Tanga,Short Rainy Season (Vuli),75000,225000,0,Cash,Second-hand Import
+246,2023-04-20,CUST246,Female,48,Electronics & Appliances,2,25,50,Zanzibar City,Long Rainy Season (Masika),62500,125000,0,Airtel Money,Local
+247,2023-10-04,CUST247,Male,41,Electronics & Appliances,2,30,60,Dar es Salaam,Short Rainy Season (Vuli),75000,150000,0,M-Pesa,Local
+248,2023-03-09,CUST248,Male,26,Clothing & Mitumba,3,300,900,Zanzibar City,Long Rainy Season (Masika),750000,2250000,0,Card,Second-hand Import
+249,2023-10-20,CUST249,Male,20,Clothing & Mitumba,1,50,50,Dodoma,Short Rainy Season (Vuli),125000,125000,0,Card,Second-hand Import
+250,2023-10-23,CUST250,Male,48,Electronics & Appliances,1,50,50,Dar es Salaam,Short Rainy Season (Vuli),125000,125000,0,Airtel Money,Imported
+251,2023-08-31,CUST251,Female,57,Cosmetics & Skin Care,4,50,200,Zanzibar City,Cool Dry Season (Kipupwe),125000,500000,0,Cash,Local
+252,2023-05-05,CUST252,Male,54,Electronics & Appliances,1,300,300,Dodoma,Long Rainy Season (Masika),750000,750000,0,Cash,Imported
+253,2023-08-31,CUST253,Female,53,Clothing & Mitumba,4,500,2000,Tanga,Cool Dry Season (Kipupwe),1250000,5000000,0,Airtel Money,Second-hand Import
+254,2023-07-28,CUST254,Male,41,Electronics & Appliances,1,500,500,Zanzibar City,Cool Dry Season (Kipupwe),1250000,1250000,0,Cash,Imported
+255,2023-04-08,CUST255,Male,48,Clothing & Mitumba,1,30,30,Dodoma,Long Rainy Season (Masika),75000,75000,0,Cash,Second-hand Import
+256,2023-02-18,CUST256,Male,23,Clothing & Mitumba,2,500,1000,Mwanza,Dry Season (Kaskazini),1250000,2500000,0,M-Pesa,Second-hand Import
+257,2023-02-19,CUST257,Male,19,Cosmetics & Skin Care,4,500,2000,Moshi,Dry Season (Kaskazini),1250000,5000000,0,Airtel Money,Local
+258,2023-12-04,CUST258,Female,37,Clothing & Mitumba,1,50,50,Mwanza,Dry Season (Kaskazini),125000,125000,0,M-Pesa,Second-hand Import
+259,2023-08-09,CUST259,Female,45,Clothing & Mitumba,4,50,200,Moshi,Cool Dry Season (Kipupwe),125000,500000,0,M-Pesa,Second-hand Import
+260,2023-07-01,CUST260,Male,28,Cosmetics & Skin Care,2,30,60,Arusha,Cool Dry Season (Kipupwe),75000,150000,0,Cash,Imported
+261,2023-08-05,CUST261,Male,21,Clothing & Mitumba,2,25,50,Arusha,Cool Dry Season (Kipupwe),62500,125000,0,M-Pesa,Second-hand Import
+262,2023-07-30,CUST262,Female,32,Cosmetics & Skin Care,4,30,120,Arusha,Cool Dry Season (Kipupwe),75000,300000,0,Card,Local
+263,2023-08-28,CUST263,Male,23,Cosmetics & Skin Care,2,30,60,Tanga,Cool Dry Season (Kipupwe),75000,150000,0,Cash,Local
+264,2023-01-28,CUST264,Male,47,Clothing & Mitumba,3,300,900,Mwanza,Dry Season (Kaskazini),750000,2250000,0,M-Pesa,Second-hand Import
+265,2023-12-11,CUST265,Male,55,Clothing & Mitumba,3,300,900,Moshi,Dry Season (Kaskazini),750000,2250000,0,Airtel Money,Second-hand Import
+266,2023-12-01,CUST266,Female,19,Electronics & Appliances,2,30,60,Dodoma,Dry Season (Kaskazini),75000,150000,0,Tigo Pesa,Imported
+267,2023-11-27,CUST267,Female,32,Cosmetics & Skin Care,3,30,90,Dar es Salaam,Short Rainy Season (Vuli),75000,225000,0,M-Pesa,Imported
+268,2023-02-20,CUST268,Female,28,Electronics & Appliances,1,30,30,Dodoma,Dry Season (Kaskazini),75000,75000,0,Tigo Pesa,Imported
+269,2023-02-01,CUST269,Male,25,Clothing & Mitumba,4,500,2000,Dar es Salaam,Dry Season (Kaskazini),1250000,5000000,0,Cash,Second-hand Import
+270,2023-07-26,CUST270,Male,43,Electronics & Appliances,1,300,300,Mbeya,Cool Dry Season (Kipupwe),750000,750000,0,Cash,Imported
+271,2023-06-23,CUST271,Female,62,Cosmetics & Skin Care,4,30,120,Dodoma,Cool Dry Season (Kipupwe),75000,300000,0,Tigo Pesa,Local
+272,2023-02-25,CUST272,Female,61,Electronics & Appliances,2,50,100,Zanzibar City,Dry Season (Kaskazini),125000,250000,0,Tigo Pesa,Imported
+273,2023-05-08,CUST273,Female,22,Cosmetics & Skin Care,1,50,50,Zanzibar City,Long Rainy Season (Masika),125000,125000,0,Airtel Money,Imported
+274,2023-04-09,CUST274,Female,23,Clothing & Mitumba,2,500,1000,Morogoro,Long Rainy Season (Masika),1250000,2500000,0,Airtel Money,Second-hand Import
+275,2023-04-08,CUST275,Male,43,Clothing & Mitumba,2,500,1000,Mwanza,Long Rainy Season (Masika),1250000,2500000,0,M-Pesa,Second-hand Import
+276,2023-10-02,CUST276,Female,21,Cosmetics & Skin Care,4,25,100,Dar es Salaam,Short Rainy Season (Vuli),62500,250000,0,M-Pesa,Local
+277,2023-08-18,CUST277,Male,36,Clothing & Mitumba,4,25,100,Dar es Salaam,Cool Dry Season (Kipupwe),62500,250000,0,Tigo Pesa,Second-hand Import
+278,2023-03-13,CUST278,Female,37,Clothing & Mitumba,4,25,100,Mwanza,Long Rainy Season (Masika),62500,250000,0,M-Pesa,Second-hand Import
+279,2023-08-05,CUST279,Male,50,Clothing & Mitumba,1,500,500,Tanga,Cool Dry Season (Kipupwe),1250000,1250000,0,Tigo Pesa,Second-hand Import
+280,2023-04-04,CUST280,Female,37,Clothing & Mitumba,3,500,1500,Morogoro,Long Rainy Season (Masika),1250000,3750000,0,Tigo Pesa,Second-hand Import
+281,2023-05-23,CUST281,Female,29,Cosmetics & Skin Care,4,500,2000,Tanga,Long Rainy Season (Masika),1250000,5000000,0,Airtel Money,Imported
+282,2023-08-25,CUST282,Female,64,Electronics & Appliances,4,50,200,Tanga,Cool Dry Season (Kipupwe),125000,500000,0,Cash,Imported
+283,2023-05-08,CUST283,Female,18,Electronics & Appliances,1,500,500,Tanga,Long Rainy Season (Masika),1250000,1250000,0,Cash,Imported
+284,2023-02-08,CUST284,Male,43,Clothing & Mitumba,4,50,200,Mwanza,Dry Season (Kaskazini),125000,500000,0,Cash,Second-hand Import
+285,2023-08-15,CUST285,Female,31,Electronics & Appliances,1,25,25,Tanga,Cool Dry Season (Kipupwe),62500,62500,0,M-Pesa,Imported
+286,2023-10-09,CUST286,Male,55,Electronics & Appliances,2,25,50,Zanzibar City,Short Rainy Season (Vuli),62500,125000,0,Cash,Imported
+287,2023-02-20,CUST287,Male,54,Clothing & Mitumba,4,25,100,Arusha,Dry Season (Kaskazini),62500,250000,0,M-Pesa,Second-hand Import
+288,2023-01-26,CUST288,Male,28,Clothing & Mitumba,4,30,120,Mbeya,Dry Season (Kaskazini),75000,300000,0,M-Pesa,Second-hand Import
+289,2023-11-30,CUST289,Male,53,Electronics & Appliances,2,30,60,Dar es Salaam,Short Rainy Season (Vuli),75000,150000,0,Cash,Local
+290,2023-10-04,CUST290,Female,30,Cosmetics & Skin Care,2,300,600,Dar es Salaam,Short Rainy Season (Vuli),750000,1500000,0,M-Pesa,Imported
+291,2023-01-08,CUST291,Male,60,Clothing & Mitumba,2,300,600,Mbeya,Dry Season (Kaskazini),750000,1500000,0,Cash,Second-hand Import
+292,2023-02-17,CUST292,Male,20,Cosmetics & Skin Care,4,300,1200,Mwanza,Dry Season (Kaskazini),750000,3000000,0,Cash,Local
+293,2023-05-02,CUST293,Male,50,Electronics & Appliances,3,30,90,Dodoma,Long Rainy Season (Masika),75000,225000,0,Tigo Pesa,Local
+294,2023-03-27,CUST294,Female,23,Clothing & Mitumba,3,30,90,Mwanza,Long Rainy Season (Masika),75000,225000,0,Cash,Second-hand Import
+295,2023-07-28,CUST295,Female,27,Cosmetics & Skin Care,3,300,900,Dar es Salaam,Cool Dry Season (Kipupwe),750000,2250000,0,Cash,Imported
+296,2023-09-06,CUST296,Female,22,Clothing & Mitumba,4,300,1200,Dar es Salaam,Short Rainy Season (Vuli),750000,3000000,0,M-Pesa,Second-hand Import
+297,2023-09-04,CUST297,Female,40,Electronics & Appliances,2,500,1000,Mbeya,Short Rainy Season (Vuli),1250000,2500000,0,Tigo Pesa,Local
+298,2023-04-20,CUST298,Male,27,Cosmetics & Skin Care,4,300,1200,Tanga,Long Rainy Season (Masika),750000,3000000,0,Cash,Local
+299,2023-07-25,CUST299,Male,61,Electronics & Appliances,2,500,1000,Mwanza,Cool Dry Season (Kipupwe),1250000,2500000,0,M-Pesa,Imported
+300,2023-01-31,CUST300,Female,19,Electronics & Appliances,4,50,200,Moshi,Dry Season (Kaskazini),125000,500000,0,Cash,Imported
+301,2023-03-26,CUST301,Male,30,Clothing & Mitumba,4,30,120,Mbeya,Long Rainy Season (Masika),75000,300000,0,Cash,Second-hand Import
+302,2023-07-14,CUST302,Male,57,Cosmetics & Skin Care,2,300,600,Zanzibar City,Cool Dry Season (Kipupwe),750000,1500000,0,M-Pesa,Local
+303,2023-01-02,CUST303,Male,19,Electronics & Appliances,3,30,90,Dar es Salaam,Dry Season (Kaskazini),75000,225000,0,M-Pesa,Imported
+304,2023-07-19,CUST304,Female,37,Electronics & Appliances,2,30,60,Mbeya,Cool Dry Season (Kipupwe),75000,150000,0,M-Pesa,Imported
+305,2023-05-16,CUST305,Female,18,Cosmetics & Skin Care,1,30,30,Mwanza,Long Rainy Season (Masika),75000,75000,0,Tigo Pesa,Imported
+306,2023-08-21,CUST306,Male,54,Electronics & Appliances,1,50,50,Dar es Salaam,Cool Dry Season (Kipupwe),125000,125000,0,Card,Imported
+307,2023-05-27,CUST307,Female,26,Electronics & Appliances,2,25,50,Dodoma,Long Rainy Season (Masika),62500,125000,0,M-Pesa,Imported
+308,2023-08-05,CUST308,Female,34,Cosmetics & Skin Care,4,300,1200,Mbeya,Cool Dry Season (Kipupwe),750000,3000000,0,Cash,Local
+309,2023-12-23,CUST309,Female,26,Cosmetics & Skin Care,1,25,25,Morogoro,Dry Season (Kaskazini),62500,62500,0,Tigo Pesa,Local
+310,2023-10-12,CUST310,Female,28,Cosmetics & Skin Care,1,25,25,Dar es Salaam,Short Rainy Season (Vuli),62500,62500,0,Cash,Local
+311,2023-12-05,CUST311,Female,32,Cosmetics & Skin Care,4,25,100,Mwanza,Dry Season (Kaskazini),62500,250000,0,M-Pesa,Local
+312,2023-09-07,CUST312,Male,41,Clothing & Mitumba,4,30,120,Arusha,Short Rainy Season (Vuli),75000,300000,0,Cash,Second-hand Import
+313,2023-03-21,CUST313,Female,55,Cosmetics & Skin Care,3,500,1500,Moshi,Long Rainy Season (Masika),1250000,3750000,0,Cash,Imported
+314,2023-04-08,CUST314,Male,52,Clothing & Mitumba,4,30,120,Tabora,Long Rainy Season (Masika),75000,300000,0,Card,Second-hand Import
+315,2023-06-01,CUST315,Male,47,Clothing & Mitumba,2,30,60,Tanga,Cool Dry Season (Kipupwe),75000,150000,0,Tigo Pesa,Second-hand Import
+316,2023-04-22,CUST316,Female,48,Clothing & Mitumba,2,25,50,Tabora,Long Rainy Season (Masika),62500,125000,0,M-Pesa,Second-hand Import
+317,2023-01-30,CUST317,Male,22,Electronics & Appliances,3,30,90,Mwanza,Dry Season (Kaskazini),75000,225000,0,M-Pesa,Imported
+318,2023-10-24,CUST318,Male,61,Clothing & Mitumba,1,25,25,Zanzibar City,Short Rainy Season (Vuli),62500,62500,0,Cash,Second-hand Import
+319,2023-10-05,CUST319,Male,31,Clothing & Mitumba,1,500,500,Zanzibar City,Short Rainy Season (Vuli),1250000,1250000,0,Cash,Second-hand Import
+320,2023-02-01,CUST320,Female,28,Electronics & Appliances,4,300,1200,Arusha,Dry Season (Kaskazini),750000,3000000,0,Cash,Imported
+321,2023-06-10,CUST321,Female,26,Electronics & Appliances,2,25,50,Tanga,Cool Dry Season (Kipupwe),62500,125000,0,M-Pesa,Imported
+322,2023-01-30,CUST322,Male,51,Electronics & Appliances,1,500,500,Morogoro,Dry Season (Kaskazini),1250000,1250000,0,Tigo Pesa,Imported
+323,2023-01-26,CUST323,Female,29,Cosmetics & Skin Care,3,300,900,Arusha,Dry Season (Kaskazini),750000,2250000,0,M-Pesa,Imported
+324,2023-10-27,CUST324,Female,52,Electronics & Appliances,3,50,150,Tabora,Short Rainy Season (Vuli),125000,375000,0,Cash,Imported
+325,2023-09-02,CUST325,Female,52,Electronics & Appliances,2,25,50,Arusha,Short Rainy Season (Vuli),62500,125000,0,Card,Imported
+326,2023-09-15,CUST326,Female,18,Clothing & Mitumba,3,25,75,Tabora,Short Rainy Season (Vuli),62500,187500,0,Tigo Pesa,Second-hand Import
+327,2023-09-29,CUST327,Male,57,Electronics & Appliances,3,50,150,Dar es Salaam,Short Rainy Season (Vuli),125000,375000,0,M-Pesa,Imported
+328,2023-03-22,CUST328,Male,39,Cosmetics & Skin Care,2,50,100,Zanzibar City,Long Rainy Season (Masika),125000,250000,0,M-Pesa,Imported
+329,2023-01-30,CUST329,Female,46,Electronics & Appliances,4,25,100,Dar es Salaam,Dry Season (Kaskazini),62500,250000,0,M-Pesa,Local
+330,2023-09-18,CUST330,Female,25,Cosmetics & Skin Care,4,50,200,Moshi,Short Rainy Season (Vuli),125000,500000,0,Cash,Imported
+331,2023-02-11,CUST331,Male,28,Electronics & Appliances,3,30,90,Tanga,Dry Season (Kaskazini),75000,225000,0,Cash,Imported
+332,2023-04-06,CUST332,Male,58,Electronics & Appliances,4,300,1200,Morogoro,Long Rainy Season (Masika),750000,3000000,0,Tigo Pesa,Imported
+333,2023-02-05,CUST333,Female,54,Electronics & Appliances,4,300,1200,Tabora,Dry Season (Kaskazini),750000,3000000,0,Cash,Imported
+334,2023-11-01,CUST334,Male,31,Electronics & Appliances,3,300,900,Morogoro,Short Rainy Season (Vuli),750000,2250000,0,Cash,Imported
+335,2023-02-04,CUST335,Female,47,Cosmetics & Skin Care,4,30,120,Tabora,Dry Season (Kaskazini),75000,300000,0,Cash,Imported
+336,2023-12-12,CUST336,Female,52,Cosmetics & Skin Care,3,50,150,Mwanza,Dry Season (Kaskazini),125000,375000,0,Cash,Imported
+337,2023-05-01,CUST337,Male,38,Clothing & Mitumba,1,500,500,Arusha,Long Rainy Season (Masika),1250000,1250000,0,Airtel Money,Second-hand Import
+338,2023-07-26,CUST338,Male,54,Cosmetics & Skin Care,2,50,100,Moshi,Cool Dry Season (Kipupwe),125000,250000,0,Tigo Pesa,Local
+339,2023-03-03,CUST339,Female,22,Electronics & Appliances,2,25,50,Zanzibar City,Long Rainy Season (Masika),62500,125000,0,M-Pesa,Imported
+340,2023-10-19,CUST340,Female,36,Clothing & Mitumba,4,300,1200,Tabora,Short Rainy Season (Vuli),750000,3000000,0,Cash,Second-hand Import
+341,2023-05-07,CUST341,Male,31,Clothing & Mitumba,4,50,200,Morogoro,Long Rainy Season (Masika),125000,500000,0,M-Pesa,Second-hand Import
+342,2023-10-24,CUST342,Female,43,Clothing & Mitumba,4,500,2000,Moshi,Short Rainy Season (Vuli),1250000,5000000,0,M-Pesa,Second-hand Import
+343,2023-11-01,CUST343,Male,21,Electronics & Appliances,2,25,50,Dodoma,Short Rainy Season (Vuli),62500,125000,0,Cash,Imported
+344,2023-01-21,CUST344,Female,42,Cosmetics & Skin Care,1,30,30,Dodoma,Dry Season (Kaskazini),75000,75000,0,M-Pesa,Local
+345,2023-11-14,CUST345,Male,62,Electronics & Appliances,1,30,30,Dar es Salaam,Short Rainy Season (Vuli),75000,75000,0,Cash,Imported
+346,2023-02-11,CUST346,Male,59,Clothing & Mitumba,2,500,1000,Zanzibar City,Dry Season (Kaskazini),1250000,2500000,0,M-Pesa,Second-hand Import
+347,2023-08-03,CUST347,Male,42,Electronics & Appliances,1,25,25,Mwanza,Cool Dry Season (Kipupwe),62500,62500,0,M-Pesa,Imported
+348,2023-12-03,CUST348,Female,35,Electronics & Appliances,2,300,600,Morogoro,Dry Season (Kaskazini),750000,1500000,0,Cash,Local
+349,2023-10-26,CUST349,Female,57,Cosmetics & Skin Care,1,50,50,Arusha,Short Rainy Season (Vuli),125000,125000,0,Cash,Imported
+350,2023-10-17,CUST350,Male,25,Cosmetics & Skin Care,3,25,75,Arusha,Short Rainy Season (Vuli),62500,187500,0,M-Pesa,Local
+351,2023-09-25,CUST351,Female,56,Clothing & Mitumba,3,30,90,Morogoro,Short Rainy Season (Vuli),75000,225000,0,M-Pesa,Second-hand Import
+352,2023-06-11,CUST352,Male,57,Electronics & Appliances,2,500,1000,Tanga,Cool Dry Season (Kipupwe),1250000,2500000,0,Airtel Money,Imported
+353,2023-05-14,CUST353,Male,31,Electronics & Appliances,1,500,500,Mwanza,Long Rainy Season (Masika),1250000,1250000,0,M-Pesa,Imported
+354,2023-04-15,CUST354,Female,49,Cosmetics & Skin Care,4,50,200,Moshi,Long Rainy Season (Masika),125000,500000,0,Cash,Local
+355,2023-12-09,CUST355,Female,55,Electronics & Appliances,1,500,500,Tabora,Dry Season (Kaskazini),1250000,1250000,1,Cash,Imported
+356,2023-06-10,CUST356,Male,50,Electronics & Appliances,3,500,1500,Tanga,Cool Dry Season (Kipupwe),1250000,3750000,0,M-Pesa,Local
+357,2023-05-03,CUST357,Female,40,Electronics & Appliances,3,25,75,Tabora,Long Rainy Season (Masika),62500,187500,0,Cash,Imported
+358,2023-05-16,CUST358,Female,32,Cosmetics & Skin Care,1,300,300,Tabora,Long Rainy Season (Masika),750000,750000,0,M-Pesa,Imported
+359,2023-07-22,CUST359,Male,50,Clothing & Mitumba,1,50,50,Tanga,Cool Dry Season (Kipupwe),125000,125000,0,Airtel Money,Second-hand Import
+360,2023-03-09,CUST360,Male,42,Clothing & Mitumba,4,25,100,Dar es Salaam,Long Rainy Season (Masika),62500,250000,0,M-Pesa,Second-hand Import
+361,2023-12-10,CUST361,Female,34,Electronics & Appliances,4,300,1200,Dodoma,Dry Season (Kaskazini),750000,3000000,0,Cash,Imported
+362,2023-11-27,CUST362,Male,50,Clothing & Mitumba,1,25,25,Tabora,Short Rainy Season (Vuli),62500,62500,0,M-Pesa,Second-hand Import
+363,2023-06-03,CUST363,Male,64,Cosmetics & Skin Care,1,25,25,Tanga,Cool Dry Season (Kipupwe),62500,62500,0,M-Pesa,Local
+364,2023-08-23,CUST364,Female,19,Cosmetics & Skin Care,1,500,500,Tanga,Cool Dry Season (Kipupwe),1250000,1250000,0,M-Pesa,Imported
+365,2023-06-11,CUST365,Male,31,Clothing & Mitumba,1,300,300,Mbeya,Cool Dry Season (Kipupwe),750000,750000,0,Airtel Money,Second-hand Import
+366,2023-02-07,CUST366,Male,57,Clothing & Mitumba,2,50,100,Dar es Salaam,Dry Season (Kaskazini),125000,250000,0,Cash,Second-hand Import
+367,2023-01-05,CUST367,Female,57,Electronics & Appliances,1,50,50,Zanzibar City,Dry Season (Kaskazini),125000,125000,0,Card,Local
+368,2023-08-23,CUST368,Female,56,Clothing & Mitumba,4,300,1200,Mbeya,Cool Dry Season (Kipupwe),750000,3000000,0,Airtel Money,Second-hand Import
+369,2023-11-15,CUST369,Male,23,Electronics & Appliances,3,500,1500,Mbeya,Short Rainy Season (Vuli),1250000,3750000,0,Cash,Imported
+370,2023-10-16,CUST370,Male,23,Electronics & Appliances,2,30,60,Morogoro,Short Rainy Season (Vuli),75000,150000,0,Cash,Local
+371,2023-02-21,CUST371,Female,20,Cosmetics & Skin Care,1,25,25,Dodoma,Dry Season (Kaskazini),62500,62500,0,Cash,Imported
+372,2023-02-07,CUST372,Female,24,Cosmetics & Skin Care,3,500,1500,Tanga,Dry Season (Kaskazini),1250000,3750000,0,Cash,Local
+373,2023-10-03,CUST373,Female,25,Cosmetics & Skin Care,2,300,600,Dodoma,Short Rainy Season (Vuli),750000,1500000,0,Cash,Local
+374,2023-04-20,CUST374,Female,59,Cosmetics & Skin Care,3,25,75,Mwanza,Long Rainy Season (Masika),62500,187500,0,M-Pesa,Local
+375,2023-09-17,CUST375,Male,32,Clothing & Mitumba,1,50,50,Morogoro,Short Rainy Season (Vuli),125000,125000,0,Cash,Second-hand Import
+376,2023-05-16,CUST376,Female,64,Cosmetics & Skin Care,1,30,30,Zanzibar City,Long Rainy Season (Masika),75000,75000,0,Cash,Local
+377,2023-03-09,CUST377,Female,46,Clothing & Mitumba,4,50,200,Dodoma,Long Rainy Season (Masika),125000,500000,0,Tigo Pesa,Second-hand Import
+378,2023-06-28,CUST378,Male,50,Cosmetics & Skin Care,1,300,300,Arusha,Cool Dry Season (Kipupwe),750000,750000,0,Cash,Local
+379,2023-02-05,CUST379,Female,47,Clothing & Mitumba,1,25,25,Tabora,Dry Season (Kaskazini),62500,62500,0,Tigo Pesa,Second-hand Import
+380,2023-05-06,CUST380,Male,56,Electronics & Appliances,2,300,600,Mwanza,Long Rainy Season (Masika),750000,1500000,0,Cash,Imported
+381,2023-07-09,CUST381,Female,44,Clothing & Mitumba,4,25,100,Dar es Salaam,Cool Dry Season (Kipupwe),62500,250000,0,Cash,Second-hand Import
+382,2023-05-26,CUST382,Female,53,Clothing & Mitumba,2,500,1000,Zanzibar City,Long Rainy Season (Masika),1250000,2500000,0,M-Pesa,Second-hand Import
+383,2023-03-22,CUST383,Female,46,Cosmetics & Skin Care,3,30,90,Mwanza,Long Rainy Season (Masika),75000,225000,0,M-Pesa,Imported
+384,2023-08-13,CUST384,Male,55,Clothing & Mitumba,1,500,500,Tabora,Cool Dry Season (Kipupwe),1250000,1250000,0,Airtel Money,Second-hand Import
+385,2023-10-06,CUST385,Male,50,Electronics & Appliances,3,500,1500,Morogoro,Short Rainy Season (Vuli),1250000,3750000,0,Tigo Pesa,Imported
+386,2023-12-27,CUST386,Female,54,Electronics & Appliances,2,300,600,Tabora,Dry Season (Kaskazini),750000,1500000,0,Tigo Pesa,Local
+387,2023-06-04,CUST387,Male,44,Cosmetics & Skin Care,1,30,30,Mbeya,Cool Dry Season (Kipupwe),75000,75000,0,Cash,Local
+388,2023-11-10,CUST388,Male,50,Electronics & Appliances,1,25,25,Tabora,Short Rainy Season (Vuli),62500,62500,0,Cash,Imported
+389,2023-12-01,CUST389,Male,21,Clothing & Mitumba,2,25,50,Mbeya,Dry Season (Kaskazini),62500,125000,0,Tigo Pesa,Second-hand Import
+390,2023-09-28,CUST390,Male,39,Electronics & Appliances,2,50,100,Morogoro,Short Rainy Season (Vuli),125000,250000,0,Tigo Pesa,Imported
+391,2023-01-05,CUST391,Male,19,Cosmetics & Skin Care,2,25,50,Moshi,Dry Season (Kaskazini),62500,125000,0,Card,Imported
+392,2023-12-08,CUST392,Male,27,Clothing & Mitumba,2,300,600,Mbeya,Dry Season (Kaskazini),750000,1500000,0,M-Pesa,Second-hand Import
+393,2023-10-11,CUST393,Female,22,Cosmetics & Skin Care,2,500,1000,Dar es Salaam,Short Rainy Season (Vuli),1250000,2500000,0,Cash,Imported
+394,2023-06-03,CUST394,Female,27,Clothing & Mitumba,1,500,500,Tabora,Cool Dry Season (Kipupwe),1250000,1250000,0,Tigo Pesa,Second-hand Import
+395,2023-12-06,CUST395,Male,50,Electronics & Appliances,2,500,1000,Tabora,Dry Season (Kaskazini),1250000,2500000,0,Cash,Imported
+396,2023-02-23,CUST396,Female,55,Cosmetics & Skin Care,1,30,30,Dar es Salaam,Dry Season (Kaskazini),75000,75000,0,Airtel Money,Imported
+397,2023-03-10,CUST397,Female,30,Cosmetics & Skin Care,1,25,25,Arusha,Long Rainy Season (Masika),62500,62500,0,Airtel Money,Imported
+398,2023-05-16,CUST398,Female,48,Clothing & Mitumba,2,300,600,Tanga,Long Rainy Season (Masika),750000,1500000,0,M-Pesa,Second-hand Import
+399,2023-03-01,CUST399,Female,64,Cosmetics & Skin Care,2,30,60,Moshi,Long Rainy Season (Masika),75000,150000,0,Tigo Pesa,Imported
+400,2023-02-24,CUST400,Male,53,Clothing & Mitumba,4,50,200,Zanzibar City,Dry Season (Kaskazini),125000,500000,0,Tigo Pesa,Second-hand Import
+401,2023-10-11,CUST401,Female,62,Clothing & Mitumba,1,300,300,Mbeya,Short Rainy Season (Vuli),750000,750000,0,Cash,Second-hand Import
+402,2023-03-21,CUST402,Female,41,Clothing & Mitumba,2,300,600,Dar es Salaam,Long Rainy Season (Masika),750000,1500000,0,Airtel Money,Second-hand Import
+403,2023-05-20,CUST403,Male,32,Clothing & Mitumba,2,300,600,Morogoro,Long Rainy Season (Masika),750000,1500000,0,M-Pesa,Second-hand Import
+404,2023-05-25,CUST404,Male,46,Electronics & Appliances,2,500,1000,Mbeya,Long Rainy Season (Masika),1250000,2500000,0,Tigo Pesa,Imported
+405,2023-11-06,CUST405,Female,25,Clothing & Mitumba,4,300,1200,Tanga,Short Rainy Season (Vuli),750000,3000000,0,Cash,Second-hand Import
+406,2023-04-18,CUST406,Female,22,Cosmetics & Skin Care,4,25,100,Morogoro,Long Rainy Season (Masika),62500,250000,0,Airtel Money,Imported
+407,2023-06-25,CUST407,Female,46,Electronics & Appliances,3,300,900,Mwanza,Cool Dry Season (Kipupwe),750000,2250000,0,Cash,Imported
+408,2023-04-15,CUST408,Female,64,Cosmetics & Skin Care,1,500,500,Tabora,Long Rainy Season (Masika),1250000,1250000,0,Cash,Local
+409,2023-12-18,CUST409,Female,21,Electronics & Appliances,3,300,900,Mwanza,Dry Season (Kaskazini),750000,2250000,0,Airtel Money,Imported
+410,2023-11-21,CUST410,Female,29,Clothing & Mitumba,2,50,100,Mbeya,Short Rainy Season (Vuli),125000,250000,0,Cash,Second-hand Import
+411,2023-05-16,CUST411,Male,62,Electronics & Appliances,4,50,200,Tanga,Long Rainy Season (Masika),125000,500000,0,Cash,Imported
+412,2023-09-16,CUST412,Female,19,Electronics & Appliances,4,500,2000,Moshi,Short Rainy Season (Vuli),1250000,5000000,0,Card,Imported
+413,2023-09-08,CUST413,Female,44,Cosmetics & Skin Care,3,25,75,Mbeya,Short Rainy Season (Vuli),62500,187500,0,Card,Imported
+414,2023-05-09,CUST414,Male,48,Cosmetics & Skin Care,4,25,100,Dar es Salaam,Long Rainy Season (Masika),62500,250000,0,M-Pesa,Imported
+415,2023-01-27,CUST415,Male,53,Clothing & Mitumba,2,30,60,Dodoma,Dry Season (Kaskazini),75000,150000,0,M-Pesa,Second-hand Import
+416,2023-02-17,CUST416,Male,53,Electronics & Appliances,4,500,2000,Mbeya,Dry Season (Kaskazini),1250000,5000000,0,M-Pesa,Imported
+417,2023-11-21,CUST417,Male,43,Electronics & Appliances,3,300,900,Tabora,Short Rainy Season (Vuli),750000,2250000,0,Cash,Imported
+418,2023-08-05,CUST418,Female,60,Electronics & Appliances,2,500,1000,Tabora,Cool Dry Season (Kipupwe),1250000,2500000,0,Cash,Imported
+419,2023-05-22,CUST419,Female,44,Clothing & Mitumba,3,30,90,Mbeya,Long Rainy Season (Masika),75000,225000,0,M-Pesa,Second-hand Import
+420,2023-01-23,CUST420,Female,22,Clothing & Mitumba,4,500,2000,Morogoro,Dry Season (Kaskazini),1250000,5000000,0,Tigo Pesa,Second-hand Import
+421,2023-01-02,CUST421,Female,37,Clothing & Mitumba,3,500,1500,Dodoma,Dry Season (Kaskazini),1250000,3750000,0,Tigo Pesa,Second-hand Import
+422,2023-06-20,CUST422,Female,28,Clothing & Mitumba,3,30,90,Dar es Salaam,Cool Dry Season (Kipupwe),75000,225000,0,Tigo Pesa,Second-hand Import
+423,2023-03-08,CUST423,Female,27,Clothing & Mitumba,1,25,25,Mbeya,Long Rainy Season (Masika),62500,62500,0,Cash,Second-hand Import
+424,2023-11-23,CUST424,Male,57,Cosmetics & Skin Care,4,300,1200,Morogoro,Short Rainy Season (Vuli),750000,3000000,0,M-Pesa,Local
+425,2023-05-15,CUST425,Female,55,Electronics & Appliances,4,30,120,Tabora,Long Rainy Season (Masika),75000,300000,0,Cash,Local
+426,2023-03-24,CUST426,Male,23,Electronics & Appliances,3,50,150,Tabora,Long Rainy Season (Masika),125000,375000,0,M-Pesa,Imported
+427,2023-08-15,CUST427,Male,25,Electronics & Appliances,1,25,25,Tanga,Cool Dry Season (Kipupwe),62500,62500,0,M-Pesa,Imported
+428,2023-10-10,CUST428,Female,40,Electronics & Appliances,4,50,200,Mbeya,Short Rainy Season (Vuli),125000,500000,0,Airtel Money,Imported
+429,2023-12-28,CUST429,Male,64,Electronics & Appliances,2,25,50,Dodoma,Dry Season (Kaskazini),62500,125000,0,Cash,Imported
+430,2023-08-07,CUST430,Female,43,Electronics & Appliances,3,300,900,Arusha,Cool Dry Season (Kipupwe),750000,2250000,0,Cash,Imported
+431,2023-10-15,CUST431,Male,63,Electronics & Appliances,4,300,1200,Dodoma,Short Rainy Season (Vuli),750000,3000000,0,Cash,Local
+432,2023-01-05,CUST432,Female,60,Electronics & Appliances,2,500,1000,Tabora,Dry Season (Kaskazini),1250000,2500000,0,Tigo Pesa,Imported
+433,2023-02-27,CUST433,Male,29,Cosmetics & Skin Care,4,50,200,Tabora,Dry Season (Kaskazini),125000,500000,0,M-Pesa,Imported
+434,2023-02-08,CUST434,Female,43,Electronics & Appliances,2,25,50,Mwanza,Dry Season (Kaskazini),62500,125000,0,Cash,Imported
+435,2023-12-20,CUST435,Female,30,Cosmetics & Skin Care,3,300,900,Tabora,Dry Season (Kaskazini),750000,2250000,0,Cash,Local
+436,2023-03-18,CUST436,Female,57,Clothing & Mitumba,4,30,120,Dar es Salaam,Long Rainy Season (Masika),75000,300000,0,Tigo Pesa,Second-hand Import
+437,2023-10-07,CUST437,Female,35,Electronics & Appliances,4,300,1200,Zanzibar City,Short Rainy Season (Vuli),750000,3000000,0,Cash,Imported
+438,2023-01-19,CUST438,Female,42,Clothing & Mitumba,1,30,30,Mbeya,Dry Season (Kaskazini),75000,75000,0,Tigo Pesa,Second-hand Import
+439,2023-07-09,CUST439,Male,50,Clothing & Mitumba,3,25,75,Dodoma,Cool Dry Season (Kipupwe),62500,187500,0,Tigo Pesa,Second-hand Import
+440,2023-10-26,CUST440,Male,64,Clothing & Mitumba,2,300,600,Zanzibar City,Short Rainy Season (Vuli),750000,1500000,0,Cash,Second-hand Import
+441,2023-10-10,CUST441,Male,57,Cosmetics & Skin Care,4,300,1200,Morogoro,Short Rainy Season (Vuli),750000,3000000,0,Cash,Imported
+442,2023-03-17,CUST442,Female,60,Clothing & Mitumba,4,25,100,Arusha,Long Rainy Season (Masika),62500,250000,0,Card,Second-hand Import
+443,2023-08-09,CUST443,Male,29,Clothing & Mitumba,2,300,600,Dar es Salaam,Cool Dry Season (Kipupwe),750000,1500000,0,Cash,Second-hand Import
+444,2023-03-07,CUST444,Female,61,Clothing & Mitumba,3,30,90,Dodoma,Long Rainy Season (Masika),75000,225000,0,Cash,Second-hand Import
+445,2023-01-22,CUST445,Female,53,Electronics & Appliances,1,300,300,Zanzibar City,Dry Season (Kaskazini),750000,750000,0,Tigo Pesa,Imported
+446,2023-06-07,CUST446,Male,21,Electronics & Appliances,1,50,50,Arusha,Cool Dry Season (Kipupwe),125000,125000,0,Airtel Money,Imported
+447,2023-07-06,CUST447,Male,22,Cosmetics & Skin Care,4,500,2000,Mwanza,Cool Dry Season (Kipupwe),1250000,5000000,0,Card,Imported
+448,2023-01-21,CUST448,Female,54,Cosmetics & Skin Care,2,30,60,Dar es Salaam,Dry Season (Kaskazini),75000,150000,0,Tigo Pesa,Imported
+449,2023-07-03,CUST449,Male,25,Electronics & Appliances,4,50,200,Dar es Salaam,Cool Dry Season (Kipupwe),125000,500000,0,Cash,Imported
+450,2023-04-18,CUST450,Female,59,Cosmetics & Skin Care,2,25,50,Mwanza,Long Rainy Season (Masika),62500,125000,0,Cash,Imported
+451,2023-12-16,CUST451,Female,45,Electronics & Appliances,1,30,30,Mbeya,Dry Season (Kaskazini),75000,75000,0,Tigo Pesa,Imported
+452,2023-05-08,CUST452,Female,48,Clothing & Mitumba,3,500,1500,Mwanza,Long Rainy Season (Masika),1250000,3750000,0,M-Pesa,Second-hand Import
+453,2023-12-08,CUST453,Female,26,Clothing & Mitumba,2,500,1000,Dar es Salaam,Dry Season (Kaskazini),1250000,2500000,0,M-Pesa,Second-hand Import
+454,2023-02-22,CUST454,Female,46,Cosmetics & Skin Care,1,25,25,Dar es Salaam,Dry Season (Kaskazini),62500,62500,0,Airtel Money,Imported
+455,2023-07-01,CUST455,Male,31,Electronics & Appliances,4,25,100,Zanzibar City,Cool Dry Season (Kipupwe),62500,250000,0,Cash,Imported
+456,2023-10-14,CUST456,Male,57,Electronics & Appliances,2,30,60,Tabora,Short Rainy Season (Vuli),75000,150000,1,M-Pesa,Imported
+457,2023-07-28,CUST457,Female,58,Cosmetics & Skin Care,3,300,900,Arusha,Cool Dry Season (Kipupwe),750000,2250000,0,Cash,Local
+458,2023-11-14,CUST458,Female,39,Electronics & Appliances,4,25,100,Mwanza,Short Rainy Season (Vuli),62500,250000,0,M-Pesa,Imported
+459,2023-03-21,CUST459,Male,28,Clothing & Mitumba,4,300,1200,Arusha,Long Rainy Season (Masika),750000,3000000,0,Cash,Second-hand Import
+460,2023-05-02,CUST460,Male,40,Cosmetics & Skin Care,1,50,50,Mwanza,Long Rainy Season (Masika),125000,125000,0,Cash,Imported
+461,2023-03-25,CUST461,Female,18,Cosmetics & Skin Care,2,500,1000,Morogoro,Long Rainy Season (Masika),1250000,2500000,0,Cash,Imported
+462,2023-04-01,CUST462,Male,63,Electronics & Appliances,4,300,1200,Dar es Salaam,Long Rainy Season (Masika),750000,3000000,0,M-Pesa,Imported
+463,2023-07-31,CUST463,Female,54,Cosmetics & Skin Care,3,500,1500,Tabora,Cool Dry Season (Kipupwe),1250000,3750000,0,Tigo Pesa,Local
+464,2023-01-13,CUST464,Male,38,Electronics & Appliances,2,300,600,Zanzibar City,Dry Season (Kaskazini),750000,1500000,0,M-Pesa,Imported
+465,2023-04-02,CUST465,Female,43,Electronics & Appliances,3,50,150,Tabora,Long Rainy Season (Masika),125000,375000,0,Card,Local
+466,2023-06-20,CUST466,Male,63,Electronics & Appliances,4,25,100,Tabora,Cool Dry Season (Kipupwe),62500,250000,0,Cash,Imported
+467,2023-07-30,CUST467,Female,53,Electronics & Appliances,3,50,150,Tabora,Cool Dry Season (Kipupwe),125000,375000,0,Cash,Imported
+468,2023-12-09,CUST468,Male,40,Electronics & Appliances,1,25,25,Arusha,Dry Season (Kaskazini),62500,62500,1,Airtel Money,Imported
+469,2023-05-08,CUST469,Male,18,Cosmetics & Skin Care,3,25,75,Mwanza,Long Rainy Season (Masika),62500,187500,0,Cash,Local
+470,2023-05-17,CUST470,Female,57,Clothing & Mitumba,2,500,1000,Moshi,Long Rainy Season (Masika),1250000,2500000,0,Card,Second-hand Import
+471,2023-03-23,CUST471,Male,32,Clothing & Mitumba,3,50,150,Morogoro,Long Rainy Season (Masika),125000,375000,0,Cash,Second-hand Import
+472,2023-12-26,CUST472,Female,38,Cosmetics & Skin Care,3,300,900,Dodoma,Dry Season (Kaskazini),750000,2250000,1,Card,Local
+473,2023-02-25,CUST473,Male,64,Cosmetics & Skin Care,1,50,50,Tabora,Dry Season (Kaskazini),125000,125000,0,Cash,Local
+474,2023-07-15,CUST474,Female,26,Clothing & Mitumba,3,500,1500,Mbeya,Cool Dry Season (Kipupwe),1250000,3750000,0,Airtel Money,Second-hand Import
+475,2023-01-20,CUST475,Male,26,Clothing & Mitumba,3,25,75,Arusha,Dry Season (Kaskazini),62500,187500,0,M-Pesa,Second-hand Import
+476,2023-08-29,CUST476,Female,27,Clothing & Mitumba,4,500,2000,Zanzibar City,Cool Dry Season (Kipupwe),1250000,5000000,0,Card,Second-hand Import
+477,2023-04-24,CUST477,Male,43,Clothing & Mitumba,4,30,120,Dodoma,Long Rainy Season (Masika),75000,300000,0,Cash,Second-hand Import
+478,2023-04-13,CUST478,Female,58,Clothing & Mitumba,2,30,60,Moshi,Long Rainy Season (Masika),75000,150000,0,M-Pesa,Second-hand Import
+479,2023-08-24,CUST479,Male,52,Electronics & Appliances,4,300,1200,Mbeya,Cool Dry Season (Kipupwe),750000,3000000,0,Card,Imported
+480,2023-06-29,CUST480,Female,42,Cosmetics & Skin Care,4,500,2000,Moshi,Cool Dry Season (Kipupwe),1250000,5000000,0,M-Pesa,Local
+481,2023-06-06,CUST481,Female,43,Electronics & Appliances,4,300,1200,Dodoma,Cool Dry Season (Kipupwe),750000,3000000,0,M-Pesa,Imported
+482,2023-04-27,CUST482,Female,28,Clothing & Mitumba,4,300,1200,Tabora,Long Rainy Season (Masika),750000,3000000,0,M-Pesa,Second-hand Import
+483,2023-04-25,CUST483,Male,55,Clothing & Mitumba,1,30,30,Mbeya,Long Rainy Season (Masika),75000,75000,0,M-Pesa,Second-hand Import
+484,2023-01-13,CUST484,Female,19,Clothing & Mitumba,4,300,1200,Moshi,Dry Season (Kaskazini),750000,3000000,0,M-Pesa,Second-hand Import
+485,2023-12-04,CUST485,Male,24,Electronics & Appliances,1,30,30,Zanzibar City,Dry Season (Kaskazini),75000,75000,0,M-Pesa,Local
+486,2023-04-09,CUST486,Female,35,Electronics & Appliances,1,25,25,Mwanza,Long Rainy Season (Masika),62500,62500,0,Airtel Money,Imported
+487,2023-07-24,CUST487,Male,44,Clothing & Mitumba,4,500,2000,Dar es Salaam,Cool Dry Season (Kipupwe),1250000,5000000,0,Cash,Second-hand Import
+488,2023-06-18,CUST488,Female,51,Electronics & Appliances,3,300,900,Mwanza,Cool Dry Season (Kipupwe),750000,2250000,0,Cash,Local
+489,2023-05-23,CUST489,Male,44,Electronics & Appliances,1,30,30,Dodoma,Long Rainy Season (Masika),75000,75000,0,Card,Imported
+490,2023-02-05,CUST490,Male,34,Clothing & Mitumba,3,50,150,Arusha,Dry Season (Kaskazini),125000,375000,0,Airtel Money,Second-hand Import
+491,2023-05-23,CUST491,Female,60,Electronics & Appliances,3,300,900,Dar es Salaam,Long Rainy Season (Masika),750000,2250000,0,M-Pesa,Imported
+492,2023-06-29,CUST492,Male,61,Cosmetics & Skin Care,4,25,100,Morogoro,Cool Dry Season (Kipupwe),62500,250000,0,M-Pesa,Imported
+493,2023-11-25,CUST493,Male,41,Cosmetics & Skin Care,2,25,50,Zanzibar City,Short Rainy Season (Vuli),62500,125000,0,Cash,Local
+494,2023-09-18,CUST494,Female,42,Cosmetics & Skin Care,4,50,200,Morogoro,Short Rainy Season (Vuli),125000,500000,0,Cash,Imported
+495,2023-07-24,CUST495,Male,24,Cosmetics & Skin Care,2,30,60,Mbeya,Cool Dry Season (Kipupwe),75000,150000,0,M-Pesa,Imported
+496,2023-12-14,CUST496,Male,23,Clothing & Mitumba,2,300,600,Dar es Salaam,Dry Season (Kaskazini),750000,1500000,0,Cash,Second-hand Import
+497,2023-10-02,CUST497,Male,41,Clothing & Mitumba,4,30,120,Morogoro,Short Rainy Season (Vuli),75000,300000,0,M-Pesa,Second-hand Import
+498,2023-06-19,CUST498,Female,50,Clothing & Mitumba,4,25,100,Morogoro,Cool Dry Season (Kipupwe),62500,250000,0,Cash,Second-hand Import
+499,2023-01-15,CUST499,Male,46,Cosmetics & Skin Care,2,30,60,Moshi,Dry Season (Kaskazini),75000,150000,0,Card,Imported
+500,2023-03-01,CUST500,Female,60,Cosmetics & Skin Care,4,25,100,Mwanza,Long Rainy Season (Masika),62500,250000,0,Card,Imported
+501,2023-05-14,CUST501,Male,39,Electronics & Appliances,2,30,60,Moshi,Long Rainy Season (Masika),75000,150000,0,M-Pesa,Local
+502,2023-04-02,CUST502,Male,43,Electronics & Appliances,3,50,150,Dar es Salaam,Long Rainy Season (Masika),125000,375000,0,M-Pesa,Imported
+503,2023-10-25,CUST503,Male,45,Cosmetics & Skin Care,4,500,2000,Dar es Salaam,Short Rainy Season (Vuli),1250000,5000000,0,Cash,Local
+504,2023-05-16,CUST504,Female,38,Cosmetics & Skin Care,3,50,150,Dodoma,Long Rainy Season (Masika),125000,375000,0,Tigo Pesa,Imported
+505,2023-01-20,CUST505,Male,24,Cosmetics & Skin Care,1,50,50,Moshi,Dry Season (Kaskazini),125000,125000,0,M-Pesa,Imported
+506,2023-02-25,CUST506,Male,34,Cosmetics & Skin Care,3,500,1500,Tanga,Dry Season (Kaskazini),1250000,3750000,0,Cash,Local
+507,2023-11-02,CUST507,Female,37,Electronics & Appliances,3,500,1500,Mwanza,Short Rainy Season (Vuli),1250000,3750000,0,Airtel Money,Imported
+508,2023-08-11,CUST508,Male,58,Cosmetics & Skin Care,2,300,600,Dar es Salaam,Cool Dry Season (Kipupwe),750000,1500000,0,Tigo Pesa,Imported
+509,2023-06-26,CUST509,Female,37,Electronics & Appliances,3,300,900,Dodoma,Cool Dry Season (Kipupwe),750000,2250000,0,Airtel Money,Imported
+510,2023-06-10,CUST510,Female,39,Cosmetics & Skin Care,4,50,200,Moshi,Cool Dry Season (Kipupwe),125000,500000,0,Tigo Pesa,Local
+511,2023-08-12,CUST511,Male,45,Cosmetics & Skin Care,2,50,100,Mwanza,Cool Dry Season (Kipupwe),125000,250000,0,M-Pesa,Imported
+512,2023-11-07,CUST512,Female,57,Cosmetics & Skin Care,1,25,25,Moshi,Short Rainy Season (Vuli),62500,62500,0,M-Pesa,Local
+513,2023-09-19,CUST513,Male,24,Electronics & Appliances,4,25,100,Morogoro,Short Rainy Season (Vuli),62500,250000,0,Airtel Money,Local
+514,2023-03-01,CUST514,Female,18,Electronics & Appliances,1,300,300,Dodoma,Long Rainy Season (Masika),750000,750000,0,Airtel Money,Imported
+515,2023-07-17,CUST515,Female,49,Clothing & Mitumba,3,300,900,Mwanza,Cool Dry Season (Kipupwe),750000,2250000,0,Cash,Second-hand Import
+516,2023-10-23,CUST516,Male,30,Cosmetics & Skin Care,4,25,100,Tabora,Short Rainy Season (Vuli),62500,250000,0,Cash,Imported
+517,2023-04-08,CUST517,Female,47,Clothing & Mitumba,4,25,100,Mbeya,Long Rainy Season (Masika),62500,250000,0,Cash,Second-hand Import
+518,2023-05-11,CUST518,Female,40,Clothing & Mitumba,1,30,30,Mbeya,Long Rainy Season (Masika),75000,75000,0,Tigo Pesa,Second-hand Import
+519,2023-01-23,CUST519,Female,36,Electronics & Appliances,4,30,120,Mwanza,Dry Season (Kaskazini),75000,300000,0,Card,Imported
+520,2023-12-29,CUST520,Female,49,Electronics & Appliances,4,25,100,Moshi,Dry Season (Kaskazini),62500,250000,0,Cash,Imported
+521,2023-08-12,CUST521,Female,47,Clothing & Mitumba,4,30,120,Dodoma,Cool Dry Season (Kipupwe),75000,300000,0,M-Pesa,Second-hand Import
+522,2023-01-01,CUST522,Male,46,Cosmetics & Skin Care,3,500,1500,Mbeya,Dry Season (Kaskazini),1250000,3750000,1,Cash,Imported
+523,2023-09-24,CUST523,Female,62,Electronics & Appliances,1,300,300,Dodoma,Short Rainy Season (Vuli),750000,750000,0,Card,Imported
+524,2023-10-03,CUST524,Male,46,Cosmetics & Skin Care,4,300,1200,Mbeya,Short Rainy Season (Vuli),750000,3000000,0,Tigo Pesa,Imported
+525,2023-12-18,CUST525,Female,47,Cosmetics & Skin Care,2,25,50,Morogoro,Dry Season (Kaskazini),62500,125000,0,Tigo Pesa,Local
+526,2023-12-10,CUST526,Male,33,Clothing & Mitumba,2,50,100,Moshi,Dry Season (Kaskazini),125000,250000,0,M-Pesa,Second-hand Import
+527,2023-04-11,CUST527,Male,57,Clothing & Mitumba,2,25,50,Morogoro,Long Rainy Season (Masika),62500,125000,0,M-Pesa,Second-hand Import
+528,2023-07-06,CUST528,Female,36,Clothing & Mitumba,2,30,60,Mbeya,Cool Dry Season (Kipupwe),75000,150000,0,Cash,Second-hand Import
+529,2023-08-09,CUST529,Female,35,Clothing & Mitumba,3,50,150,Tabora,Cool Dry Season (Kipupwe),125000,375000,0,Cash,Second-hand Import
+530,2023-02-05,CUST530,Female,18,Electronics & Appliances,4,30,120,Tabora,Dry Season (Kaskazini),75000,300000,0,Airtel Money,Imported
+531,2023-12-07,CUST531,Male,31,Electronics & Appliances,1,500,500,Morogoro,Dry Season (Kaskazini),1250000,1250000,0,Tigo Pesa,Imported
+532,2023-06-19,CUST532,Female,64,Clothing & Mitumba,4,30,120,Tabora,Cool Dry Season (Kipupwe),75000,300000,0,Card,Second-hand Import
+533,2023-11-16,CUST533,Male,19,Electronics & Appliances,3,500,1500,Mbeya,Short Rainy Season (Vuli),1250000,3750000,0,Card,Imported
+534,2023-06-10,CUST534,Male,45,Clothing & Mitumba,2,500,1000,Mwanza,Cool Dry Season (Kipupwe),1250000,2500000,0,M-Pesa,Second-hand Import
+535,2023-12-06,CUST535,Male,47,Cosmetics & Skin Care,3,30,90,Morogoro,Dry Season (Kaskazini),75000,225000,0,Tigo Pesa,Imported
+536,2023-03-05,CUST536,Female,55,Cosmetics & Skin Care,4,30,120,Arusha,Long Rainy Season (Masika),75000,300000,0,Airtel Money,Imported
+537,2023-06-03,CUST537,Female,21,Cosmetics & Skin Care,1,500,500,Moshi,Cool Dry Season (Kipupwe),1250000,1250000,0,Tigo Pesa,Local
+538,2023-09-17,CUST538,Male,18,Clothing & Mitumba,3,50,150,Tabora,Short Rainy Season (Vuli),125000,375000,0,Cash,Second-hand Import
+539,2023-06-08,CUST539,Male,25,Cosmetics & Skin Care,1,500,500,Tabora,Cool Dry Season (Kipupwe),1250000,1250000,0,M-Pesa,Imported
+540,2023-12-08,CUST540,Female,46,Electronics & Appliances,3,300,900,Dar es Salaam,Dry Season (Kaskazini),750000,2250000,0,Cash,Local
+541,2023-07-29,CUST541,Male,56,Cosmetics & Skin Care,1,500,500,Tanga,Cool Dry Season (Kipupwe),1250000,1250000,0,Card,Imported
+542,2023-06-17,CUST542,Female,20,Cosmetics & Skin Care,1,50,50,Morogoro,Cool Dry Season (Kipupwe),125000,125000,0,M-Pesa,Imported
+543,2023-07-26,CUST543,Male,49,Cosmetics & Skin Care,2,300,600,Zanzibar City,Cool Dry Season (Kipupwe),750000,1500000,0,Cash,Local
+544,2023-12-23,CUST544,Female,27,Electronics & Appliances,1,25,25,Tabora,Dry Season (Kaskazini),62500,62500,0,M-Pesa,Imported
+545,2023-06-01,CUST545,Male,27,Clothing & Mitumba,2,25,50,Moshi,Cool Dry Season (Kipupwe),62500,125000,0,M-Pesa,Second-hand Import
+546,2023-10-11,CUST546,Female,36,Electronics & Appliances,4,50,200,Arusha,Short Rainy Season (Vuli),125000,500000,0,Cash,Local
+547,2023-03-07,CUST547,Male,63,Clothing & Mitumba,4,500,2000,Tabora,Long Rainy Season (Masika),1250000,5000000,0,Cash,Second-hand Import
+548,2023-04-09,CUST548,Female,51,Clothing & Mitumba,2,30,60,Arusha,Long Rainy Season (Masika),75000,150000,0,M-Pesa,Second-hand Import
+549,2023-08-04,CUST549,Female,50,Cosmetics & Skin Care,2,50,100,Mbeya,Cool Dry Season (Kipupwe),125000,250000,0,M-Pesa,Local
+550,2023-12-07,CUST550,Male,40,Clothing & Mitumba,3,300,900,Mbeya,Dry Season (Kaskazini),750000,2250000,0,Tigo Pesa,Second-hand Import
+551,2023-07-14,CUST551,Male,45,Electronics & Appliances,3,300,900,Tanga,Cool Dry Season (Kipupwe),750000,2250000,0,M-Pesa,Imported
+552,2023-12-13,CUST552,Female,49,Electronics & Appliances,3,25,75,Mwanza,Dry Season (Kaskazini),62500,187500,0,Airtel Money,Imported
+553,2023-03-31,CUST553,Male,24,Clothing & Mitumba,4,300,1200,Zanzibar City,Long Rainy Season (Masika),750000,3000000,0,M-Pesa,Second-hand Import
+554,2023-11-12,CUST554,Female,46,Cosmetics & Skin Care,3,50,150,Dar es Salaam,Short Rainy Season (Vuli),125000,375000,0,M-Pesa,Imported
+555,2023-10-19,CUST555,Male,25,Cosmetics & Skin Care,1,300,300,Tanga,Short Rainy Season (Vuli),750000,750000,0,Airtel Money,Local
+556,2023-06-04,CUST556,Female,18,Electronics & Appliances,1,50,50,Dodoma,Cool Dry Season (Kipupwe),125000,125000,0,M-Pesa,Imported
+557,2023-07-27,CUST557,Female,20,Cosmetics & Skin Care,3,30,90,Dar es Salaam,Cool Dry Season (Kipupwe),75000,225000,0,Cash,Local
+558,2023-10-08,CUST558,Female,41,Clothing & Mitumba,1,25,25,Morogoro,Short Rainy Season (Vuli),62500,62500,0,Cash,Second-hand Import
+559,2023-01-01,CUST559,Female,40,Clothing & Mitumba,4,300,1200,Moshi,Dry Season (Kaskazini),750000,3000000,1,Tigo Pesa,Second-hand Import
+560,2023-06-05,CUST560,Female,25,Electronics & Appliances,1,50,50,Dodoma,Cool Dry Season (Kipupwe),125000,125000,0,M-Pesa,Imported
+561,2023-05-27,CUST561,Female,64,Clothing & Mitumba,4,500,2000,Dodoma,Long Rainy Season (Masika),1250000,5000000,0,Tigo Pesa,Second-hand Import
+562,2023-04-18,CUST562,Male,54,Electronics & Appliances,2,25,50,Tanga,Long Rainy Season (Masika),62500,125000,0,Cash,Imported
+563,2023-08-09,CUST563,Male,20,Clothing & Mitumba,2,30,60,Mwanza,Cool Dry Season (Kipupwe),75000,150000,0,Cash,Second-hand Import
+564,2023-10-24,CUST564,Male,50,Electronics & Appliances,2,50,100,Tanga,Short Rainy Season (Vuli),125000,250000,0,Cash,Imported
+565,2023-11-07,CUST565,Female,45,Cosmetics & Skin Care,2,30,60,Morogoro,Short Rainy Season (Vuli),75000,150000,0,Cash,Local
+566,2023-12-02,CUST566,Female,64,Clothing & Mitumba,1,30,30,Tabora,Dry Season (Kaskazini),75000,75000,0,M-Pesa,Second-hand Import
+567,2023-06-14,CUST567,Female,25,Clothing & Mitumba,3,300,900,Tabora,Cool Dry Season (Kipupwe),750000,2250000,0,Cash,Second-hand Import
+568,2023-08-27,CUST568,Female,51,Electronics & Appliances,1,300,300,Mwanza,Cool Dry Season (Kipupwe),750000,750000,0,M-Pesa,Local
+569,2023-08-15,CUST569,Male,52,Electronics & Appliances,4,50,200,Morogoro,Cool Dry Season (Kipupwe),125000,500000,0,Airtel Money,Imported
+570,2023-08-15,CUST570,Male,49,Clothing & Mitumba,1,500,500,Mwanza,Cool Dry Season (Kipupwe),1250000,1250000,0,Cash,Second-hand Import
+571,2023-12-12,CUST571,Female,41,Electronics & Appliances,1,50,50,Arusha,Dry Season (Kaskazini),125000,125000,0,M-Pesa,Imported
+572,2023-04-20,CUST572,Male,31,Clothing & Mitumba,4,500,2000,Tabora,Long Rainy Season (Masika),1250000,5000000,0,Tigo Pesa,Second-hand Import
+573,2023-09-19,CUST573,Male,49,Cosmetics & Skin Care,2,30,60,Dodoma,Short Rainy Season (Vuli),75000,150000,0,Cash,Local
+574,2023-08-31,CUST574,Female,63,Electronics & Appliances,2,25,50,Zanzibar City,Cool Dry Season (Kipupwe),62500,125000,0,M-Pesa,Imported
+575,2023-03-28,CUST575,Male,60,Clothing & Mitumba,2,50,100,Moshi,Long Rainy Season (Masika),125000,250000,0,Airtel Money,Second-hand Import
+576,2023-12-04,CUST576,Female,33,Cosmetics & Skin Care,3,50,150,Morogoro,Dry Season (Kaskazini),125000,375000,0,Airtel Money,Local
+577,2023-02-13,CUST577,Male,21,Cosmetics & Skin Care,4,500,2000,Dar es Salaam,Dry Season (Kaskazini),1250000,5000000,0,Cash,Imported
+578,2023-05-26,CUST578,Female,54,Clothing & Mitumba,4,30,120,Mwanza,Long Rainy Season (Masika),75000,300000,0,Airtel Money,Second-hand Import
+579,2023-09-21,CUST579,Female,38,Electronics & Appliances,1,30,30,Moshi,Short Rainy Season (Vuli),75000,75000,0,M-Pesa,Imported
+580,2023-12-06,CUST580,Female,31,Clothing & Mitumba,3,500,1500,Dar es Salaam,Dry Season (Kaskazini),1250000,3750000,0,Cash,Second-hand Import
+581,2023-11-21,CUST581,Female,48,Cosmetics & Skin Care,2,30,60,Moshi,Short Rainy Season (Vuli),75000,150000,0,M-Pesa,Local
+582,2023-11-14,CUST582,Male,35,Clothing & Mitumba,3,300,900,Zanzibar City,Short Rainy Season (Vuli),750000,2250000,0,Card,Second-hand Import
+583,2023-06-21,CUST583,Female,24,Electronics & Appliances,4,25,100,Dar es Salaam,Cool Dry Season (Kipupwe),62500,250000,0,M-Pesa,Imported
+584,2023-02-17,CUST584,Female,27,Cosmetics & Skin Care,4,50,200,Tanga,Dry Season (Kaskazini),125000,500000,0,Cash,Imported
+585,2023-05-01,CUST585,Female,24,Clothing & Mitumba,1,25,25,Mbeya,Long Rainy Season (Masika),62500,62500,0,M-Pesa,Second-hand Import
+586,2023-12-11,CUST586,Male,50,Electronics & Appliances,1,50,50,Tanga,Dry Season (Kaskazini),125000,125000,0,Cash,Imported
+587,2023-06-08,CUST587,Female,40,Cosmetics & Skin Care,4,300,1200,Tabora,Cool Dry Season (Kipupwe),750000,3000000,0,Cash,Imported
+588,2023-04-26,CUST588,Male,38,Electronics & Appliances,2,30,60,Mbeya,Long Rainy Season (Masika),75000,150000,1,Cash,Imported
+589,2023-04-12,CUST589,Female,36,Cosmetics & Skin Care,2,500,1000,Tanga,Long Rainy Season (Masika),1250000,2500000,0,Cash,Imported
+590,2023-03-17,CUST590,Male,36,Clothing & Mitumba,3,300,900,Mbeya,Long Rainy Season (Masika),750000,2250000,0,Cash,Second-hand Import
+591,2023-01-13,CUST591,Male,53,Electronics & Appliances,4,25,100,Mbeya,Dry Season (Kaskazini),62500,250000,0,Cash,Local
+592,2023-01-24,CUST592,Female,46,Cosmetics & Skin Care,4,500,2000,Dodoma,Dry Season (Kaskazini),1250000,5000000,0,M-Pesa,Imported
+593,2023-05-06,CUST593,Male,35,Electronics & Appliances,2,30,60,Mwanza,Long Rainy Season (Masika),75000,150000,0,Cash,Imported
+594,2023-09-01,CUST594,Female,19,Electronics & Appliances,2,300,600,Mwanza,Short Rainy Season (Vuli),750000,1500000,0,Cash,Imported
+595,2023-11-09,CUST595,Female,18,Clothing & Mitumba,4,500,2000,Dodoma,Short Rainy Season (Vuli),1250000,5000000,0,Airtel Money,Second-hand Import
+596,2023-02-07,CUST596,Female,64,Electronics & Appliances,1,300,300,Moshi,Dry Season (Kaskazini),750000,750000,0,M-Pesa,Imported
+597,2023-08-22,CUST597,Male,22,Cosmetics & Skin Care,4,300,1200,Arusha,Cool Dry Season (Kipupwe),750000,3000000,0,M-Pesa,Imported
+598,2023-08-01,CUST598,Male,37,Cosmetics & Skin Care,4,30,120,Moshi,Cool Dry Season (Kipupwe),75000,300000,0,Cash,Local
+599,2023-11-19,CUST599,Female,28,Cosmetics & Skin Care,2,50,100,Dar es Salaam,Short Rainy Season (Vuli),125000,250000,0,Cash,Imported
+600,2023-10-22,CUST600,Female,59,Cosmetics & Skin Care,2,500,1000,Dar es Salaam,Short Rainy Season (Vuli),1250000,2500000,0,Cash,Imported
+601,2023-04-10,CUST601,Male,19,Clothing & Mitumba,1,30,30,Mbeya,Long Rainy Season (Masika),75000,75000,0,Cash,Second-hand Import
+602,2023-12-23,CUST602,Female,20,Electronics & Appliances,1,300,300,Tanga,Dry Season (Kaskazini),750000,750000,0,Cash,Imported
+603,2023-07-16,CUST603,Female,40,Clothing & Mitumba,3,30,90,Tanga,Cool Dry Season (Kipupwe),75000,225000,0,Cash,Second-hand Import
+604,2023-09-11,CUST604,Female,29,Electronics & Appliances,4,50,200,Mwanza,Short Rainy Season (Vuli),125000,500000,0,Cash,Imported
+605,2023-07-24,CUST605,Male,37,Electronics & Appliances,2,500,1000,Morogoro,Cool Dry Season (Kipupwe),1250000,2500000,0,Cash,Imported
+606,2023-05-05,CUST606,Male,22,Electronics & Appliances,1,50,50,Moshi,Long Rainy Season (Masika),125000,125000,0,M-Pesa,Imported
+607,2023-03-17,CUST607,Male,54,Clothing & Mitumba,3,25,75,Tabora,Long Rainy Season (Masika),62500,187500,0,Cash,Second-hand Import
+608,2023-12-02,CUST608,Female,55,Electronics & Appliances,3,500,1500,Zanzibar City,Dry Season (Kaskazini),1250000,3750000,0,Cash,Local
+609,2023-12-19,CUST609,Female,47,Clothing & Mitumba,2,50,100,Tanga,Dry Season (Kaskazini),125000,250000,0,M-Pesa,Second-hand Import
+610,2023-01-03,CUST610,Female,26,Cosmetics & Skin Care,2,300,600,Zanzibar City,Dry Season (Kaskazini),750000,1500000,0,M-Pesa,Imported
+611,2023-02-24,CUST611,Male,51,Cosmetics & Skin Care,3,500,1500,Mbeya,Dry Season (Kaskazini),1250000,3750000,0,Cash,Imported
+612,2023-08-06,CUST612,Female,61,Electronics & Appliances,1,500,500,Zanzibar City,Cool Dry Season (Kipupwe),1250000,1250000,0,Tigo Pesa,Imported
+613,2023-04-23,CUST613,Female,52,Clothing & Mitumba,3,30,90,Tabora,Long Rainy Season (Masika),75000,225000,0,M-Pesa,Second-hand Import
+614,2023-04-01,CUST614,Female,39,Cosmetics & Skin Care,4,300,1200,Dodoma,Long Rainy Season (Masika),750000,3000000,0,Cash,Local
+615,2023-12-23,CUST615,Female,61,Clothing & Mitumba,4,25,100,Tabora,Dry Season (Kaskazini),62500,250000,0,Airtel Money,Second-hand Import
+616,2023-09-23,CUST616,Male,41,Clothing & Mitumba,2,50,100,Zanzibar City,Short Rainy Season (Vuli),125000,250000,0,Airtel Money,Second-hand Import
+617,2023-08-26,CUST617,Male,34,Electronics & Appliances,1,30,30,Tabora,Cool Dry Season (Kipupwe),75000,75000,0,Cash,Imported
+618,2023-01-26,CUST618,Female,27,Cosmetics & Skin Care,1,50,50,Arusha,Dry Season (Kaskazini),125000,125000,0,Cash,Imported
+619,2023-10-13,CUST619,Male,47,Electronics & Appliances,4,25,100,Mbeya,Short Rainy Season (Vuli),62500,250000,0,Tigo Pesa,Imported
+620,2023-05-08,CUST620,Male,63,Electronics & Appliances,3,25,75,Moshi,Long Rainy Season (Masika),62500,187500,0,Tigo Pesa,Imported
+621,2023-03-04,CUST621,Female,40,Cosmetics & Skin Care,2,500,1000,Dodoma,Long Rainy Season (Masika),1250000,2500000,0,Cash,Local
+622,2023-08-22,CUST622,Female,49,Cosmetics & Skin Care,3,25,75,Tanga,Cool Dry Season (Kipupwe),62500,187500,0,Cash,Imported
+623,2023-03-10,CUST623,Male,34,Clothing & Mitumba,3,50,150,Dar es Salaam,Long Rainy Season (Masika),125000,375000,0,Cash,Second-hand Import
+624,2023-08-26,CUST624,Female,34,Cosmetics & Skin Care,3,300,900,Moshi,Cool Dry Season (Kipupwe),750000,2250000,0,M-Pesa,Local
+625,2023-12-08,CUST625,Male,31,Clothing & Mitumba,1,300,300,Dar es Salaam,Dry Season (Kaskazini),750000,750000,0,M-Pesa,Second-hand Import
+626,2023-09-29,CUST626,Female,26,Clothing & Mitumba,4,500,2000,Mbeya,Short Rainy Season (Vuli),1250000,5000000,0,Cash,Second-hand Import
+627,2023-10-14,CUST627,Male,57,Clothing & Mitumba,1,50,50,Dodoma,Short Rainy Season (Vuli),125000,125000,1,M-Pesa,Second-hand Import
+628,2023-11-01,CUST628,Female,19,Cosmetics & Skin Care,4,50,200,Mwanza,Short Rainy Season (Vuli),125000,500000,0,Tigo Pesa,Local
+629,2023-06-12,CUST629,Male,62,Electronics & Appliances,2,25,50,Tanga,Cool Dry Season (Kipupwe),62500,125000,0,Cash,Imported
+630,2023-08-15,CUST630,Male,42,Clothing & Mitumba,2,50,100,Arusha,Cool Dry Season (Kipupwe),125000,250000,0,Cash,Second-hand Import
+631,2023-11-10,CUST631,Male,56,Electronics & Appliances,3,30,90,Mwanza,Short Rainy Season (Vuli),75000,225000,0,Tigo Pesa,Local
+632,2023-09-16,CUST632,Female,26,Electronics & Appliances,4,25,100,Mbeya,Short Rainy Season (Vuli),62500,250000,0,Airtel Money,Imported
+633,2023-08-07,CUST633,Male,39,Cosmetics & Skin Care,4,30,120,Moshi,Cool Dry Season (Kipupwe),75000,300000,0,M-Pesa,Imported
+634,2023-10-08,CUST634,Male,60,Electronics & Appliances,4,500,2000,Arusha,Short Rainy Season (Vuli),1250000,5000000,0,M-Pesa,Imported
+635,2023-08-17,CUST635,Female,63,Electronics & Appliances,3,300,900,Tabora,Cool Dry Season (Kipupwe),750000,2250000,0,Cash,Imported
+636,2023-03-23,CUST636,Female,21,Cosmetics & Skin Care,3,500,1500,Zanzibar City,Long Rainy Season (Masika),1250000,3750000,0,M-Pesa,Imported
+637,2023-09-01,CUST637,Male,43,Clothing & Mitumba,2,300,600,Arusha,Short Rainy Season (Vuli),750000,1500000,0,M-Pesa,Second-hand Import
+638,2023-08-19,CUST638,Male,46,Electronics & Appliances,1,500,500,Mbeya,Cool Dry Season (Kipupwe),1250000,1250000,0,Cash,Local
+639,2023-05-13,CUST639,Female,62,Cosmetics & Skin Care,4,50,200,Morogoro,Long Rainy Season (Masika),125000,500000,0,Cash,Imported
+640,2023-05-07,CUST640,Female,51,Electronics & Appliances,4,30,120,Zanzibar City,Long Rainy Season (Masika),75000,300000,0,Cash,Imported
+641,2023-11-23,CUST641,Female,40,Electronics & Appliances,1,300,300,Dar es Salaam,Short Rainy Season (Vuli),750000,750000,0,Cash,Imported
+642,2023-05-22,CUST642,Female,54,Clothing & Mitumba,4,25,100,Tanga,Long Rainy Season (Masika),62500,250000,0,Cash,Second-hand Import
+643,2023-09-24,CUST643,Female,28,Electronics & Appliances,3,30,90,Dar es Salaam,Short Rainy Season (Vuli),75000,225000,0,Cash,Local
+644,2023-09-06,CUST644,Male,23,Cosmetics & Skin Care,3,25,75,Arusha,Short Rainy Season (Vuli),62500,187500,0,Cash,Imported
+645,2023-11-17,CUST645,Female,35,Electronics & Appliances,4,30,120,Dar es Salaam,Short Rainy Season (Vuli),75000,300000,0,Cash,Imported
+646,2023-05-03,CUST646,Male,38,Clothing & Mitumba,3,30,90,Mbeya,Long Rainy Season (Masika),75000,225000,0,Airtel Money,Second-hand Import
+647,2023-05-21,CUST647,Male,59,Clothing & Mitumba,3,500,1500,Tabora,Long Rainy Season (Masika),1250000,3750000,0,M-Pesa,Second-hand Import
+648,2023-08-14,CUST648,Male,53,Cosmetics & Skin Care,4,300,1200,Moshi,Cool Dry Season (Kipupwe),750000,3000000,0,M-Pesa,Imported
+649,2023-02-09,CUST649,Female,58,Clothing & Mitumba,2,300,600,Tanga,Dry Season (Kaskazini),750000,1500000,0,Tigo Pesa,Second-hand Import
+650,2024-01-01,CUST650,Male,55,Electronics & Appliances,1,30,30,Dar es Salaam,Dry Season (Kaskazini),75000,75000,1,M-Pesa,Imported
+651,2023-05-27,CUST651,Male,51,Clothing & Mitumba,3,50,150,Dar es Salaam,Long Rainy Season (Masika),125000,375000,0,Cash,Second-hand Import
+652,2023-05-01,CUST652,Female,34,Cosmetics & Skin Care,2,50,100,Arusha,Long Rainy Season (Masika),125000,250000,0,M-Pesa,Local
+653,2023-05-20,CUST653,Male,54,Clothing & Mitumba,3,25,75,Moshi,Long Rainy Season (Masika),62500,187500,0,M-Pesa,Second-hand Import
+654,2023-06-21,CUST654,Male,42,Clothing & Mitumba,3,25,75,Mwanza,Cool Dry Season (Kipupwe),62500,187500,0,Tigo Pesa,Second-hand Import
+655,2023-06-13,CUST655,Female,55,Clothing & Mitumba,1,500,500,Dar es Salaam,Cool Dry Season (Kipupwe),1250000,1250000,0,M-Pesa,Second-hand Import
+656,2023-10-04,CUST656,Male,29,Cosmetics & Skin Care,3,30,90,Mbeya,Short Rainy Season (Vuli),75000,225000,0,Cash,Local
+657,2023-02-11,CUST657,Male,40,Clothing & Mitumba,1,25,25,Morogoro,Dry Season (Kaskazini),62500,62500,0,Cash,Second-hand Import
+658,2023-03-12,CUST658,Male,59,Clothing & Mitumba,1,25,25,Tanga,Long Rainy Season (Masika),62500,62500,0,Cash,Second-hand Import
+659,2023-03-19,CUST659,Female,39,Electronics & Appliances,1,30,30,Dar es Salaam,Long Rainy Season (Masika),75000,75000,0,M-Pesa,Imported
+660,2023-04-29,CUST660,Female,38,Cosmetics & Skin Care,2,500,1000,Mbeya,Long Rainy Season (Masika),1250000,2500000,0,M-Pesa,Local
+661,2023-07-16,CUST661,Female,44,Clothing & Mitumba,4,25,100,Mbeya,Cool Dry Season (Kipupwe),62500,250000,0,Cash,Second-hand Import
+662,2023-12-22,CUST662,Male,48,Cosmetics & Skin Care,2,500,1000,Tanga,Dry Season (Kaskazini),1250000,2500000,0,Card,Local
+663,2023-03-20,CUST663,Male,23,Clothing & Mitumba,4,300,1200,Mwanza,Long Rainy Season (Masika),750000,3000000,0,M-Pesa,Second-hand Import
+664,2023-12-28,CUST664,Female,44,Clothing & Mitumba,4,500,2000,Mbeya,Dry Season (Kaskazini),1250000,5000000,0,Cash,Second-hand Import
+665,2023-04-20,CUST665,Male,57,Clothing & Mitumba,1,50,50,Morogoro,Long Rainy Season (Masika),125000,125000,0,Cash,Second-hand Import
+666,2023-02-02,CUST666,Male,51,Electronics & Appliances,3,50,150,Mbeya,Dry Season (Kaskazini),125000,375000,0,Cash,Local
+667,2023-08-01,CUST667,Female,29,Electronics & Appliances,1,500,500,Mbeya,Cool Dry Season (Kipupwe),1250000,1250000,0,Cash,Imported
+668,2023-07-28,CUST668,Female,62,Electronics & Appliances,3,50,150,Mbeya,Cool Dry Season (Kipupwe),125000,375000,0,Cash,Imported
+669,2023-06-19,CUST669,Male,24,Cosmetics & Skin Care,4,300,1200,Tabora,Cool Dry Season (Kipupwe),750000,3000000,0,Cash,Imported
+670,2023-10-05,CUST670,Male,27,Cosmetics & Skin Care,1,30,30,Tabora,Short Rainy Season (Vuli),75000,75000,0,Cash,Local
+671,2023-08-27,CUST671,Male,62,Electronics & Appliances,3,50,150,Mwanza,Cool Dry Season (Kipupwe),125000,375000,0,Cash,Imported
+672,2023-08-01,CUST672,Female,34,Cosmetics & Skin Care,2,50,100,Dar es Salaam,Cool Dry Season (Kipupwe),125000,250000,0,Airtel Money,Imported
+673,2023-02-01,CUST673,Female,43,Clothing & Mitumba,3,500,1500,Mbeya,Dry Season (Kaskazini),1250000,3750000,0,Cash,Second-hand Import
+674,2023-04-16,CUST674,Female,38,Clothing & Mitumba,1,300,300,Moshi,Long Rainy Season (Masika),750000,750000,0,M-Pesa,Second-hand Import
+675,2023-08-04,CUST675,Female,45,Clothing & Mitumba,2,30,60,Dar es Salaam,Cool Dry Season (Kipupwe),75000,150000,0,M-Pesa,Second-hand Import
+676,2023-07-19,CUST676,Male,63,Electronics & Appliances,3,500,1500,Mwanza,Cool Dry Season (Kipupwe),1250000,3750000,0,Card,Imported
+677,2023-10-27,CUST677,Female,19,Cosmetics & Skin Care,3,500,1500,Dodoma,Short Rainy Season (Vuli),1250000,3750000,0,Cash,Local
+678,2023-12-23,CUST678,Female,60,Electronics & Appliances,3,300,900,Dar es Salaam,Dry Season (Kaskazini),750000,2250000,0,Cash,Imported
+679,2023-01-11,CUST679,Female,18,Cosmetics & Skin Care,3,30,90,Dar es Salaam,Dry Season (Kaskazini),75000,225000,0,Card,Local
+680,2023-10-22,CUST680,Female,53,Clothing & Mitumba,3,300,900,Zanzibar City,Short Rainy Season (Vuli),750000,2250000,0,Airtel Money,Second-hand Import
+681,2023-07-14,CUST681,Female,43,Electronics & Appliances,2,30,60,Arusha,Cool Dry Season (Kipupwe),75000,150000,0,Tigo Pesa,Local
+682,2023-09-02,CUST682,Male,46,Cosmetics & Skin Care,4,300,1200,Zanzibar City,Short Rainy Season (Vuli),750000,3000000,0,Cash,Imported
+683,2023-01-04,CUST683,Male,38,Cosmetics & Skin Care,2,500,1000,Morogoro,Dry Season (Kaskazini),1250000,2500000,0,Cash,Local
+684,2023-06-30,CUST684,Female,28,Clothing & Mitumba,2,500,1000,Tabora,Cool Dry Season (Kipupwe),1250000,2500000,0,M-Pesa,Second-hand Import
+685,2023-06-02,CUST685,Male,57,Electronics & Appliances,2,25,50,Tabora,Cool Dry Season (Kipupwe),62500,125000,0,Airtel Money,Imported
+686,2023-07-19,CUST686,Female,28,Electronics & Appliances,4,50,200,Arusha,Cool Dry Season (Kipupwe),125000,500000,0,M-Pesa,Local
+687,2023-08-03,CUST687,Female,53,Electronics & Appliances,1,300,300,Tanga,Cool Dry Season (Kipupwe),750000,750000,0,M-Pesa,Imported
+688,2023-10-03,CUST688,Male,56,Clothing & Mitumba,4,25,100,Tanga,Short Rainy Season (Vuli),62500,250000,0,Cash,Second-hand Import
+689,2023-10-07,CUST689,Male,57,Electronics & Appliances,2,50,100,Mwanza,Short Rainy Season (Vuli),125000,250000,0,Tigo Pesa,Imported
+690,2023-11-05,CUST690,Female,52,Clothing & Mitumba,3,300,900,Arusha,Short Rainy Season (Vuli),750000,2250000,0,Cash,Second-hand Import
+691,2023-04-23,CUST691,Female,51,Clothing & Mitumba,3,30,90,Dar es Salaam,Long Rainy Season (Masika),75000,225000,0,Cash,Second-hand Import
+692,2023-09-07,CUST692,Female,64,Clothing & Mitumba,2,50,100,Tanga,Short Rainy Season (Vuli),125000,250000,0,M-Pesa,Second-hand Import
+693,2023-04-23,CUST693,Male,41,Cosmetics & Skin Care,3,500,1500,Mbeya,Long Rainy Season (Masika),1250000,3750000,0,M-Pesa,Local
+694,2023-05-20,CUST694,Female,39,Electronics & Appliances,2,25,50,Moshi,Long Rainy Season (Masika),62500,125000,0,Cash,Local
+695,2023-08-12,CUST695,Female,22,Electronics & Appliances,3,50,150,Dar es Salaam,Cool Dry Season (Kipupwe),125000,375000,0,Cash,Imported
+696,2023-09-06,CUST696,Female,50,Clothing & Mitumba,4,50,200,Morogoro,Short Rainy Season (Vuli),125000,500000,0,M-Pesa,Second-hand Import
+697,2023-01-15,CUST697,Male,53,Clothing & Mitumba,1,500,500,Mbeya,Dry Season (Kaskazini),1250000,1250000,0,Cash,Second-hand Import
+698,2023-07-19,CUST698,Female,64,Electronics & Appliances,1,300,300,Mbeya,Cool Dry Season (Kipupwe),750000,750000,0,M-Pesa,Imported
+699,2023-06-22,CUST699,Female,37,Clothing & Mitumba,4,30,120,Arusha,Cool Dry Season (Kipupwe),75000,300000,0,Cash,Second-hand Import
+700,2023-12-09,CUST700,Male,36,Electronics & Appliances,4,500,2000,Mwanza,Dry Season (Kaskazini),1250000,5000000,1,M-Pesa,Imported
+701,2023-12-14,CUST701,Female,52,Cosmetics & Skin Care,2,30,60,Morogoro,Dry Season (Kaskazini),75000,150000,0,M-Pesa,Local
+702,2023-07-27,CUST702,Female,60,Clothing & Mitumba,2,300,600,Tanga,Cool Dry Season (Kipupwe),750000,1500000,0,Cash,Second-hand Import
+703,2023-03-26,CUST703,Male,34,Electronics & Appliances,2,50,100,Arusha,Long Rainy Season (Masika),125000,250000,0,Cash,Imported
+704,2023-08-28,CUST704,Female,62,Clothing & Mitumba,3,30,90,Tanga,Cool Dry Season (Kipupwe),75000,225000,0,Cash,Second-hand Import
+705,2023-03-07,CUST705,Male,60,Electronics & Appliances,2,25,50,Arusha,Long Rainy Season (Masika),62500,125000,0,Cash,Imported
+706,2023-11-15,CUST706,Male,51,Electronics & Appliances,4,25,100,Arusha,Short Rainy Season (Vuli),62500,250000,0,Card,Local
+707,2023-10-01,CUST707,Female,26,Clothing & Mitumba,1,500,500,Arusha,Short Rainy Season (Vuli),1250000,1250000,0,Cash,Second-hand Import
+708,2023-01-14,CUST708,Female,43,Cosmetics & Skin Care,3,300,900,Mwanza,Dry Season (Kaskazini),750000,2250000,0,Tigo Pesa,Local
+709,2023-07-21,CUST709,Female,19,Electronics & Appliances,2,500,1000,Arusha,Cool Dry Season (Kipupwe),1250000,2500000,0,Cash,Imported
+710,2023-10-31,CUST710,Female,26,Electronics & Appliances,3,500,1500,Dodoma,Short Rainy Season (Vuli),1250000,3750000,0,M-Pesa,Imported
+711,2023-10-16,CUST711,Male,26,Electronics & Appliances,3,500,1500,Moshi,Short Rainy Season (Vuli),1250000,3750000,0,Tigo Pesa,Imported
+712,2023-12-06,CUST712,Female,57,Cosmetics & Skin Care,2,25,50,Tanga,Dry Season (Kaskazini),62500,125000,0,M-Pesa,Imported
+713,2023-01-14,CUST713,Male,34,Cosmetics & Skin Care,3,25,75,Dar es Salaam,Dry Season (Kaskazini),62500,187500,0,M-Pesa,Local
+714,2023-02-12,CUST714,Female,18,Clothing & Mitumba,1,500,500,Zanzibar City,Dry Season (Kaskazini),1250000,1250000,0,M-Pesa,Second-hand Import
+715,2023-11-26,CUST715,Female,42,Cosmetics & Skin Care,4,25,100,Morogoro,Short Rainy Season (Vuli),62500,250000,0,Cash,Imported
+716,2023-08-08,CUST716,Female,60,Clothing & Mitumba,4,300,1200,Tabora,Cool Dry Season (Kipupwe),750000,3000000,0,Airtel Money,Second-hand Import
+717,2023-03-11,CUST717,Male,57,Clothing & Mitumba,1,500,500,Mwanza,Long Rainy Season (Masika),1250000,1250000,0,Tigo Pesa,Second-hand Import
+718,2023-08-25,CUST718,Female,59,Cosmetics & Skin Care,3,25,75,Dar es Salaam,Cool Dry Season (Kipupwe),62500,187500,0,Card,Local
+719,2023-04-04,CUST719,Female,42,Clothing & Mitumba,2,30,60,Mbeya,Long Rainy Season (Masika),75000,150000,0,Cash,Second-hand Import
+720,2023-01-26,CUST720,Female,56,Cosmetics & Skin Care,3,500,1500,Dodoma,Dry Season (Kaskazini),1250000,3750000,0,Tigo Pesa,Local
+721,2023-05-14,CUST721,Female,52,Clothing & Mitumba,1,500,500,Tabora,Long Rainy Season (Masika),1250000,1250000,0,Airtel Money,Second-hand Import
+722,2023-07-14,CUST722,Male,20,Cosmetics & Skin Care,3,300,900,Zanzibar City,Cool Dry Season (Kipupwe),750000,2250000,0,Cash,Imported
+723,2023-06-17,CUST723,Female,54,Cosmetics & Skin Care,4,50,200,Dar es Salaam,Cool Dry Season (Kipupwe),125000,500000,0,Cash,Local
+724,2023-04-19,CUST724,Male,61,Clothing & Mitumba,3,50,150,Tabora,Long Rainy Season (Masika),125000,375000,0,Tigo Pesa,Second-hand Import
+725,2023-08-21,CUST725,Male,61,Electronics & Appliances,1,300,300,Dar es Salaam,Cool Dry Season (Kipupwe),750000,750000,0,M-Pesa,Imported
+726,2023-06-17,CUST726,Male,47,Clothing & Mitumba,4,300,1200,Dodoma,Cool Dry Season (Kipupwe),750000,3000000,0,Tigo Pesa,Second-hand Import
+727,2023-06-22,CUST727,Male,55,Cosmetics & Skin Care,3,300,900,Zanzibar City,Cool Dry Season (Kipupwe),750000,2250000,0,Cash,Local
+728,2023-07-14,CUST728,Male,51,Electronics & Appliances,3,50,150,Mbeya,Cool Dry Season (Kipupwe),125000,375000,0,Tigo Pesa,Imported
+729,2023-05-23,CUST729,Male,29,Clothing & Mitumba,4,300,1200,Arusha,Long Rainy Season (Masika),750000,3000000,0,Cash,Second-hand Import
+730,2023-08-04,CUST730,Female,36,Clothing & Mitumba,2,25,50,Tanga,Cool Dry Season (Kipupwe),62500,125000,0,Cash,Second-hand Import
+731,2023-05-10,CUST731,Male,54,Clothing & Mitumba,4,500,2000,Mbeya,Long Rainy Season (Masika),1250000,5000000,0,Cash,Second-hand Import
+732,2023-02-11,CUST732,Male,61,Electronics & Appliances,2,500,1000,Arusha,Dry Season (Kaskazini),1250000,2500000,0,Tigo Pesa,Imported
+733,2023-08-29,CUST733,Male,34,Cosmetics & Skin Care,1,30,30,Mwanza,Cool Dry Season (Kipupwe),75000,75000,0,M-Pesa,Local
+734,2023-01-10,CUST734,Female,27,Clothing & Mitumba,1,30,30,Moshi,Dry Season (Kaskazini),75000,75000,0,M-Pesa,Second-hand Import
+735,2023-10-04,CUST735,Female,64,Clothing & Mitumba,4,500,2000,Morogoro,Short Rainy Season (Vuli),1250000,5000000,0,Cash,Second-hand Import
+736,2023-01-27,CUST736,Male,29,Clothing & Mitumba,4,25,100,Morogoro,Dry Season (Kaskazini),62500,250000,0,Airtel Money,Second-hand Import
+737,2023-06-29,CUST737,Female,33,Clothing & Mitumba,1,50,50,Tanga,Cool Dry Season (Kipupwe),125000,125000,0,Cash,Second-hand Import
+738,2023-04-25,CUST738,Male,41,Clothing & Mitumba,2,50,100,Zanzibar City,Long Rainy Season (Masika),125000,250000,0,Tigo Pesa,Second-hand Import
+739,2023-11-29,CUST739,Male,36,Cosmetics & Skin Care,1,25,25,Dodoma,Short Rainy Season (Vuli),62500,62500,0,M-Pesa,Local
+740,2023-02-05,CUST740,Female,25,Cosmetics & Skin Care,4,50,200,Zanzibar City,Dry Season (Kaskazini),125000,500000,0,Cash,Imported
+741,2023-11-30,CUST741,Male,48,Clothing & Mitumba,1,300,300,Dodoma,Short Rainy Season (Vuli),750000,750000,0,M-Pesa,Second-hand Import
+742,2023-01-21,CUST742,Female,38,Electronics & Appliances,4,500,2000,Zanzibar City,Dry Season (Kaskazini),1250000,5000000,0,Cash,Imported
+743,2023-01-16,CUST743,Female,34,Cosmetics & Skin Care,4,500,2000,Moshi,Dry Season (Kaskazini),1250000,5000000,0,Tigo Pesa,Local
+744,2023-05-07,CUST744,Male,40,Electronics & Appliances,1,25,25,Mwanza,Long Rainy Season (Masika),62500,62500,0,M-Pesa,Local
+745,2023-04-13,CUST745,Male,54,Cosmetics & Skin Care,2,50,100,Mwanza,Long Rainy Season (Masika),125000,250000,0,Cash,Local
+746,2023-01-11,CUST746,Female,33,Clothing & Mitumba,3,30,90,Arusha,Dry Season (Kaskazini),75000,225000,0,Airtel Money,Second-hand Import
+747,2023-11-15,CUST747,Male,23,Cosmetics & Skin Care,1,30,30,Tabora,Short Rainy Season (Vuli),75000,75000,0,Cash,Local
+748,2023-03-20,CUST748,Male,25,Clothing & Mitumba,3,50,150,Mwanza,Long Rainy Season (Masika),125000,375000,0,M-Pesa,Second-hand Import
+749,2023-05-03,CUST749,Male,42,Cosmetics & Skin Care,1,30,30,Mwanza,Long Rainy Season (Masika),75000,75000,0,Airtel Money,Imported
+750,2023-03-06,CUST750,Female,35,Clothing & Mitumba,3,25,75,Mbeya,Long Rainy Season (Masika),62500,187500,0,M-Pesa,Second-hand Import
+751,2023-08-31,CUST751,Female,42,Clothing & Mitumba,2,25,50,Mbeya,Cool Dry Season (Kipupwe),62500,125000,0,Cash,Second-hand Import
+752,2023-12-09,CUST752,Male,29,Clothing & Mitumba,2,50,100,Arusha,Dry Season (Kaskazini),125000,250000,1,Airtel Money,Second-hand Import
+753,2023-02-28,CUST753,Female,32,Clothing & Mitumba,1,30,30,Tabora,Dry Season (Kaskazini),75000,75000,0,M-Pesa,Second-hand Import
+754,2023-10-16,CUST754,Female,43,Electronics & Appliances,4,25,100,Tanga,Short Rainy Season (Vuli),62500,250000,0,Cash,Local
+755,2023-04-22,CUST755,Female,58,Clothing & Mitumba,3,25,75,Mbeya,Long Rainy Season (Masika),62500,187500,0,Cash,Second-hand Import
+756,2023-08-27,CUST756,Female,62,Electronics & Appliances,4,300,1200,Tanga,Cool Dry Season (Kipupwe),750000,3000000,0,Tigo Pesa,Imported
+757,2023-12-25,CUST757,Female,43,Electronics & Appliances,4,300,1200,Dar es Salaam,Dry Season (Kaskazini),750000,3000000,1,M-Pesa,Imported
+758,2023-05-12,CUST758,Male,64,Clothing & Mitumba,4,25,100,Mbeya,Long Rainy Season (Masika),62500,250000,0,M-Pesa,Second-hand Import
+759,2023-07-08,CUST759,Male,49,Electronics & Appliances,2,50,100,Moshi,Cool Dry Season (Kipupwe),125000,250000,0,Airtel Money,Imported
+760,2023-03-27,CUST760,Male,27,Cosmetics & Skin Care,1,500,500,Tabora,Long Rainy Season (Masika),1250000,1250000,0,Tigo Pesa,Imported
+761,2023-11-07,CUST761,Female,33,Clothing & Mitumba,1,500,500,Arusha,Short Rainy Season (Vuli),1250000,1250000,0,Cash,Second-hand Import
+762,2023-11-07,CUST762,Female,24,Electronics & Appliances,2,25,50,Dar es Salaam,Short Rainy Season (Vuli),62500,125000,0,Cash,Imported
+763,2023-02-28,CUST763,Male,34,Clothing & Mitumba,2,25,50,Tabora,Dry Season (Kaskazini),62500,125000,0,Cash,Second-hand Import
+764,2023-03-25,CUST764,Female,40,Clothing & Mitumba,1,25,25,Moshi,Long Rainy Season (Masika),62500,62500,0,Tigo Pesa,Second-hand Import
+765,2023-06-09,CUST765,Male,43,Clothing & Mitumba,4,50,200,Tabora,Cool Dry Season (Kipupwe),125000,500000,0,Cash,Second-hand Import
+766,2023-02-25,CUST766,Male,38,Electronics & Appliances,3,300,900,Moshi,Dry Season (Kaskazini),750000,2250000,0,M-Pesa,Imported
+767,2023-10-24,CUST767,Male,39,Cosmetics & Skin Care,3,25,75,Moshi,Short Rainy Season (Vuli),62500,187500,0,Tigo Pesa,Local
+768,2023-01-14,CUST768,Female,24,Cosmetics & Skin Care,3,25,75,Tanga,Dry Season (Kaskazini),62500,187500,0,Airtel Money,Imported
+769,2023-06-09,CUST769,Female,31,Electronics & Appliances,4,30,120,Zanzibar City,Cool Dry Season (Kipupwe),75000,300000,0,Cash,Imported
+770,2023-10-22,CUST770,Male,32,Clothing & Mitumba,1,50,50,Dar es Salaam,Short Rainy Season (Vuli),125000,125000,0,Tigo Pesa,Second-hand Import
+771,2023-12-13,CUST771,Male,24,Electronics & Appliances,2,25,50,Tabora,Dry Season (Kaskazini),62500,125000,0,Cash,Imported
+772,2023-07-12,CUST772,Male,26,Electronics & Appliances,1,30,30,Dodoma,Cool Dry Season (Kipupwe),75000,75000,0,Tigo Pesa,Imported
+773,2023-07-23,CUST773,Male,25,Electronics & Appliances,4,500,2000,Dar es Salaam,Cool Dry Season (Kipupwe),1250000,5000000,0,Cash,Imported
+774,2023-04-12,CUST774,Female,40,Clothing & Mitumba,2,25,50,Zanzibar City,Long Rainy Season (Masika),62500,125000,0,Cash,Second-hand Import
+775,2023-02-08,CUST775,Female,46,Electronics & Appliances,4,25,100,Dar es Salaam,Dry Season (Kaskazini),62500,250000,0,Tigo Pesa,Imported
+776,2023-10-31,CUST776,Male,35,Clothing & Mitumba,3,30,90,Mwanza,Short Rainy Season (Vuli),75000,225000,0,Cash,Second-hand Import
+777,2023-12-20,CUST777,Male,48,Electronics & Appliances,3,50,150,Dodoma,Dry Season (Kaskazini),125000,375000,0,Cash,Imported
+778,2023-11-18,CUST778,Female,47,Cosmetics & Skin Care,4,25,100,Zanzibar City,Short Rainy Season (Vuli),62500,250000,0,Tigo Pesa,Local
+779,2023-05-05,CUST779,Female,56,Electronics & Appliances,2,500,1000,Tanga,Long Rainy Season (Masika),1250000,2500000,0,Tigo Pesa,Imported
+780,2023-02-22,CUST780,Male,52,Electronics & Appliances,2,25,50,Tabora,Dry Season (Kaskazini),62500,125000,0,M-Pesa,Imported
+781,2023-12-23,CUST781,Male,35,Cosmetics & Skin Care,1,500,500,Morogoro,Dry Season (Kaskazini),1250000,1250000,0,M-Pesa,Imported
+782,2023-06-04,CUST782,Male,59,Clothing & Mitumba,3,300,900,Zanzibar City,Cool Dry Season (Kipupwe),750000,2250000,0,M-Pesa,Second-hand Import
+783,2023-12-17,CUST783,Female,56,Clothing & Mitumba,1,300,300,Arusha,Dry Season (Kaskazini),750000,750000,0,Cash,Second-hand Import
+784,2023-11-04,CUST784,Female,34,Electronics & Appliances,1,500,500,Tabora,Short Rainy Season (Vuli),1250000,1250000,0,Cash,Local
+785,2023-03-03,CUST785,Female,31,Cosmetics & Skin Care,4,50,200,Zanzibar City,Long Rainy Season (Masika),125000,500000,0,Cash,Imported
+786,2023-10-17,CUST786,Male,48,Clothing & Mitumba,4,25,100,Mwanza,Short Rainy Season (Vuli),62500,250000,0,Airtel Money,Second-hand Import
+787,2023-01-22,CUST787,Male,41,Electronics & Appliances,1,25,25,Morogoro,Dry Season (Kaskazini),62500,62500,0,M-Pesa,Imported
+788,2023-06-27,CUST788,Female,52,Cosmetics & Skin Care,3,300,900,Mwanza,Cool Dry Season (Kipupwe),750000,2250000,0,M-Pesa,Imported
+789,2023-09-30,CUST789,Female,61,Clothing & Mitumba,4,500,2000,Morogoro,Short Rainy Season (Vuli),1250000,5000000,0,M-Pesa,Second-hand Import
+790,2023-08-08,CUST790,Male,62,Clothing & Mitumba,1,25,25,Arusha,Cool Dry Season (Kipupwe),62500,62500,0,Airtel Money,Second-hand Import
+791,2023-12-05,CUST791,Female,51,Cosmetics & Skin Care,1,25,25,Tabora,Dry Season (Kaskazini),62500,62500,0,Cash,Imported
+792,2023-07-09,CUST792,Female,20,Cosmetics & Skin Care,1,50,50,Tanga,Cool Dry Season (Kipupwe),125000,125000,0,M-Pesa,Imported
+793,2023-02-05,CUST793,Male,54,Cosmetics & Skin Care,1,30,30,Mwanza,Dry Season (Kaskazini),75000,75000,0,M-Pesa,Imported
+794,2023-09-17,CUST794,Female,60,Cosmetics & Skin Care,1,300,300,Mwanza,Short Rainy Season (Vuli),750000,750000,0,M-Pesa,Imported
+795,2023-11-28,CUST795,Male,57,Electronics & Appliances,1,300,300,Moshi,Short Rainy Season (Vuli),750000,750000,0,Cash,Imported
+796,2023-06-24,CUST796,Male,43,Cosmetics & Skin Care,4,30,120,Morogoro,Cool Dry Season (Kipupwe),75000,300000,0,Airtel Money,Local
+797,2023-01-07,CUST797,Male,40,Clothing & Mitumba,3,25,75,Mbeya,Dry Season (Kaskazini),62500,187500,0,Airtel Money,Second-hand Import
+798,2023-08-04,CUST798,Male,61,Clothing & Mitumba,1,50,50,Tabora,Cool Dry Season (Kipupwe),125000,125000,0,M-Pesa,Second-hand Import
+799,2023-09-08,CUST799,Male,56,Electronics & Appliances,2,50,100,Morogoro,Short Rainy Season (Vuli),125000,250000,0,M-Pesa,Imported
+800,2023-02-24,CUST800,Male,32,Clothing & Mitumba,4,300,1200,Moshi,Dry Season (Kaskazini),750000,3000000,0,Airtel Money,Second-hand Import
+801,2023-08-10,CUST801,Male,21,Clothing & Mitumba,4,50,200,Dar es Salaam,Cool Dry Season (Kipupwe),125000,500000,0,Tigo Pesa,Second-hand Import
+802,2023-07-05,CUST802,Female,46,Cosmetics & Skin Care,1,30,30,Morogoro,Cool Dry Season (Kipupwe),75000,75000,0,Cash,Local
+803,2023-11-22,CUST803,Male,39,Clothing & Mitumba,4,25,100,Tanga,Short Rainy Season (Vuli),62500,250000,0,M-Pesa,Second-hand Import
+804,2023-08-24,CUST804,Male,42,Electronics & Appliances,1,30,30,Tabora,Cool Dry Season (Kipupwe),75000,75000,0,M-Pesa,Imported
+805,2023-12-29,CUST805,Female,30,Cosmetics & Skin Care,3,500,1500,Moshi,Dry Season (Kaskazini),1250000,3750000,0,M-Pesa,Local
+806,2023-03-20,CUST806,Female,35,Cosmetics & Skin Care,3,300,900,Dar es Salaam,Long Rainy Season (Masika),750000,2250000,0,Tigo Pesa,Imported
+807,2023-08-11,CUST807,Female,50,Electronics & Appliances,4,50,200,Dodoma,Cool Dry Season (Kipupwe),125000,500000,0,Airtel Money,Imported
+808,2023-04-01,CUST808,Male,33,Cosmetics & Skin Care,4,500,2000,Moshi,Long Rainy Season (Masika),1250000,5000000,0,Airtel Money,Imported
+809,2023-09-25,CUST809,Female,62,Cosmetics & Skin Care,2,50,100,Dodoma,Short Rainy Season (Vuli),125000,250000,0,M-Pesa,Local
+810,2023-11-30,CUST810,Male,59,Electronics & Appliances,4,25,100,Tabora,Short Rainy Season (Vuli),62500,250000,0,Cash,Local
+811,2023-05-19,CUST811,Male,61,Cosmetics & Skin Care,2,25,50,Mwanza,Long Rainy Season (Masika),62500,125000,0,Card,Imported
+812,2023-11-12,CUST812,Male,19,Electronics & Appliances,3,25,75,Moshi,Short Rainy Season (Vuli),62500,187500,0,Tigo Pesa,Local
+813,2023-10-03,CUST813,Male,52,Electronics & Appliances,3,50,150,Arusha,Short Rainy Season (Vuli),125000,375000,0,Cash,Imported
+814,2023-09-05,CUST814,Female,59,Clothing & Mitumba,1,500,500,Dodoma,Short Rainy Season (Vuli),1250000,1250000,0,Airtel Money,Second-hand Import
+815,2023-08-27,CUST815,Female,51,Clothing & Mitumba,3,25,75,Tanga,Cool Dry Season (Kipupwe),62500,187500,0,Airtel Money,Second-hand Import
+816,2023-08-12,CUST816,Male,47,Cosmetics & Skin Care,2,500,1000,Arusha,Cool Dry Season (Kipupwe),1250000,2500000,0,M-Pesa,Local
+817,2023-10-31,CUST817,Male,30,Cosmetics & Skin Care,4,50,200,Zanzibar City,Short Rainy Season (Vuli),125000,500000,0,M-Pesa,Imported
+818,2023-05-18,CUST818,Male,30,Electronics & Appliances,1,500,500,Zanzibar City,Long Rainy Season (Masika),1250000,1250000,0,Cash,Imported
+819,2023-06-15,CUST819,Female,35,Cosmetics & Skin Care,2,50,100,Dar es Salaam,Cool Dry Season (Kipupwe),125000,250000,0,Cash,Imported
+820,2023-05-06,CUST820,Male,49,Electronics & Appliances,4,50,200,Mwanza,Long Rainy Season (Masika),125000,500000,0,Cash,Imported
+821,2023-02-14,CUST821,Male,49,Electronics & Appliances,1,300,300,Tabora,Dry Season (Kaskazini),750000,750000,0,Tigo Pesa,Imported
+822,2023-05-23,CUST822,Female,52,Cosmetics & Skin Care,3,50,150,Moshi,Long Rainy Season (Masika),125000,375000,0,Cash,Imported
+823,2023-08-19,CUST823,Female,56,Electronics & Appliances,2,50,100,Mbeya,Cool Dry Season (Kipupwe),125000,250000,0,Cash,Local
+824,2023-05-05,CUST824,Male,63,Clothing & Mitumba,4,30,120,Tanga,Long Rainy Season (Masika),75000,300000,0,Cash,Second-hand Import
+825,2023-08-26,CUST825,Female,46,Cosmetics & Skin Care,1,25,25,Dodoma,Cool Dry Season (Kipupwe),62500,62500,0,M-Pesa,Imported
+826,2023-10-19,CUST826,Female,46,Clothing & Mitumba,1,300,300,Tabora,Short Rainy Season (Vuli),750000,750000,0,Airtel Money,Second-hand Import
+827,2023-11-09,CUST827,Male,61,Cosmetics & Skin Care,3,300,900,Arusha,Short Rainy Season (Vuli),750000,2250000,0,Cash,Imported
+828,2023-12-09,CUST828,Female,33,Electronics & Appliances,4,300,1200,Zanzibar City,Dry Season (Kaskazini),750000,3000000,1,Cash,Imported
+829,2023-07-14,CUST829,Male,61,Cosmetics & Skin Care,3,30,90,Tanga,Cool Dry Season (Kipupwe),75000,225000,0,Tigo Pesa,Local
+830,2023-06-22,CUST830,Female,64,Clothing & Mitumba,3,50,150,Mbeya,Cool Dry Season (Kipupwe),125000,375000,0,M-Pesa,Second-hand Import
+831,2023-01-15,CUST831,Male,27,Electronics & Appliances,4,25,100,Moshi,Dry Season (Kaskazini),62500,250000,0,Cash,Imported
+832,2023-09-11,CUST832,Male,47,Cosmetics & Skin Care,4,500,2000,Dar es Salaam,Short Rainy Season (Vuli),1250000,5000000,0,M-Pesa,Imported
+833,2023-06-16,CUST833,Male,42,Cosmetics & Skin Care,4,50,200,Mbeya,Cool Dry Season (Kipupwe),125000,500000,0,Cash,Imported
+834,2023-04-04,CUST834,Female,56,Cosmetics & Skin Care,2,30,60,Tanga,Long Rainy Season (Masika),75000,150000,0,Cash,Imported
+835,2023-09-07,CUST835,Male,37,Clothing & Mitumba,4,50,200,Mbeya,Short Rainy Season (Vuli),125000,500000,0,M-Pesa,Second-hand Import
+836,2023-04-19,CUST836,Female,22,Clothing & Mitumba,1,50,50,Tanga,Long Rainy Season (Masika),125000,125000,0,M-Pesa,Second-hand Import
+837,2023-07-01,CUST837,Male,18,Cosmetics & Skin Care,3,30,90,Tanga,Cool Dry Season (Kipupwe),75000,225000,0,Airtel Money,Local
+838,2023-05-13,CUST838,Male,47,Electronics & Appliances,2,300,600,Morogoro,Long Rainy Season (Masika),750000,1500000,0,Cash,Imported
+839,2023-06-24,CUST839,Female,20,Electronics & Appliances,4,300,1200,Dodoma,Cool Dry Season (Kipupwe),750000,3000000,0,M-Pesa,Imported
+840,2023-05-24,CUST840,Male,62,Clothing & Mitumba,2,25,50,Zanzibar City,Long Rainy Season (Masika),62500,125000,0,M-Pesa,Second-hand Import
+841,2023-11-02,CUST841,Male,31,Electronics & Appliances,4,25,100,Morogoro,Short Rainy Season (Vuli),62500,250000,0,Cash,Imported
+842,2023-12-26,CUST842,Female,47,Clothing & Mitumba,2,300,600,Moshi,Dry Season (Kaskazini),750000,1500000,1,M-Pesa,Second-hand Import
+843,2023-05-22,CUST843,Male,21,Cosmetics & Skin Care,3,500,1500,Morogoro,Long Rainy Season (Masika),1250000,3750000,0,Cash,Imported
+844,2023-10-12,CUST844,Male,35,Clothing & Mitumba,3,50,150,Mwanza,Short Rainy Season (Vuli),125000,375000,0,Card,Second-hand Import
+845,2023-01-06,CUST845,Male,54,Clothing & Mitumba,1,500,500,Mwanza,Dry Season (Kaskazini),1250000,1250000,0,Cash,Second-hand Import
+846,2023-09-22,CUST846,Male,42,Cosmetics & Skin Care,1,50,50,Zanzibar City,Short Rainy Season (Vuli),125000,125000,0,M-Pesa,Imported
+847,2023-04-08,CUST847,Female,18,Electronics & Appliances,4,300,1200,Mbeya,Long Rainy Season (Masika),750000,3000000,0,Cash,Imported
+848,2023-02-13,CUST848,Female,63,Clothing & Mitumba,3,25,75,Dodoma,Dry Season (Kaskazini),62500,187500,0,Card,Second-hand Import
+849,2023-05-04,CUST849,Male,32,Clothing & Mitumba,2,25,50,Zanzibar City,Long Rainy Season (Masika),62500,125000,0,M-Pesa,Second-hand Import
+850,2023-07-28,CUST850,Female,26,Cosmetics & Skin Care,2,500,1000,Tanga,Cool Dry Season (Kipupwe),1250000,2500000,0,M-Pesa,Local
+851,2023-09-08,CUST851,Male,32,Electronics & Appliances,2,25,50,Arusha,Short Rainy Season (Vuli),62500,125000,0,Cash,Imported
+852,2023-10-12,CUST852,Female,41,Clothing & Mitumba,1,300,300,Dodoma,Short Rainy Season (Vuli),750000,750000,0,Tigo Pesa,Second-hand Import
+853,2023-05-04,CUST853,Male,21,Cosmetics & Skin Care,2,500,1000,Dodoma,Long Rainy Season (Masika),1250000,2500000,0,Cash,Local
+854,2023-12-20,CUST854,Male,29,Clothing & Mitumba,1,50,50,Tanga,Dry Season (Kaskazini),125000,125000,0,Airtel Money,Second-hand Import
+855,2023-09-01,CUST855,Male,54,Cosmetics & Skin Care,1,25,25,Tanga,Short Rainy Season (Vuli),62500,62500,0,Cash,Imported
+856,2023-11-27,CUST856,Male,54,Electronics & Appliances,4,30,120,Dar es Salaam,Short Rainy Season (Vuli),75000,300000,0,Cash,Imported
+857,2023-12-31,CUST857,Male,60,Electronics & Appliances,2,25,50,Zanzibar City,Dry Season (Kaskazini),62500,125000,0,Cash,Imported
+858,2023-09-09,CUST858,Male,23,Electronics & Appliances,2,50,100,Tanga,Short Rainy Season (Vuli),125000,250000,0,M-Pesa,Local
+859,2023-08-18,CUST859,Female,56,Electronics & Appliances,3,500,1500,Mwanza,Cool Dry Season (Kipupwe),1250000,3750000,0,M-Pesa,Imported
+860,2023-01-09,CUST860,Male,63,Clothing & Mitumba,4,50,200,Moshi,Dry Season (Kaskazini),125000,500000,0,Cash,Second-hand Import
+861,2023-02-17,CUST861,Female,41,Clothing & Mitumba,3,30,90,Arusha,Dry Season (Kaskazini),75000,225000,0,Tigo Pesa,Second-hand Import
+862,2023-05-31,CUST862,Male,28,Electronics & Appliances,4,300,1200,Zanzibar City,Long Rainy Season (Masika),750000,3000000,0,M-Pesa,Local
+863,2023-04-24,CUST863,Female,30,Electronics & Appliances,2,25,50,Tabora,Long Rainy Season (Masika),62500,125000,0,M-Pesa,Local
+864,2023-07-27,CUST864,Female,51,Electronics & Appliances,1,500,500,Mwanza,Cool Dry Season (Kipupwe),1250000,1250000,0,M-Pesa,Imported
+865,2023-12-21,CUST865,Female,42,Clothing & Mitumba,1,300,300,Mbeya,Dry Season (Kaskazini),750000,750000,0,M-Pesa,Second-hand Import
+866,2023-05-05,CUST866,Male,24,Electronics & Appliances,1,50,50,Tanga,Long Rainy Season (Masika),125000,125000,0,M-Pesa,Imported
+867,2023-06-06,CUST867,Male,21,Electronics & Appliances,1,500,500,Tabora,Cool Dry Season (Kipupwe),1250000,1250000,0,Cash,Imported
+868,2023-12-06,CUST868,Female,25,Electronics & Appliances,1,300,300,Tanga,Dry Season (Kaskazini),750000,750000,0,Cash,Imported
+869,2023-10-25,CUST869,Male,37,Cosmetics & Skin Care,3,500,1500,Dodoma,Short Rainy Season (Vuli),1250000,3750000,0,Airtel Money,Local
+870,2023-07-08,CUST870,Female,46,Electronics & Appliances,4,30,120,Mwanza,Cool Dry Season (Kipupwe),75000,300000,0,Airtel Money,Local
+871,2023-08-31,CUST871,Male,62,Cosmetics & Skin Care,2,30,60,Dodoma,Cool Dry Season (Kipupwe),75000,150000,0,Cash,Imported
+872,2023-10-11,CUST872,Female,63,Cosmetics & Skin Care,3,25,75,Dar es Salaam,Short Rainy Season (Vuli),62500,187500,0,Cash,Imported
+873,2023-09-29,CUST873,Female,27,Electronics & Appliances,4,25,100,Dodoma,Short Rainy Season (Vuli),62500,250000,0,M-Pesa,Imported
+874,2023-06-26,CUST874,Male,60,Cosmetics & Skin Care,1,30,30,Dar es Salaam,Cool Dry Season (Kipupwe),75000,75000,0,M-Pesa,Imported
+875,2023-08-06,CUST875,Female,51,Electronics & Appliances,4,500,2000,Dar es Salaam,Cool Dry Season (Kipupwe),1250000,5000000,0,Cash,Local
+876,2023-10-09,CUST876,Male,43,Clothing & Mitumba,4,30,120,Tabora,Short Rainy Season (Vuli),75000,300000,0,Cash,Second-hand Import
+877,2023-06-19,CUST877,Female,58,Clothing & Mitumba,1,25,25,Tanga,Cool Dry Season (Kipupwe),62500,62500,0,Tigo Pesa,Second-hand Import
+878,2023-06-30,CUST878,Female,20,Clothing & Mitumba,1,30,30,Mbeya,Cool Dry Season (Kipupwe),75000,75000,0,M-Pesa,Second-hand Import
+879,2023-12-26,CUST879,Male,23,Clothing & Mitumba,1,30,30,Dodoma,Dry Season (Kaskazini),75000,75000,1,Cash,Second-hand Import
+880,2023-08-21,CUST880,Male,22,Cosmetics & Skin Care,2,500,1000,Mwanza,Cool Dry Season (Kipupwe),1250000,2500000,0,Cash,Imported
+881,2023-05-19,CUST881,Male,22,Electronics & Appliances,1,300,300,Dar es Salaam,Long Rainy Season (Masika),750000,750000,0,Cash,Imported
+882,2023-06-06,CUST882,Female,64,Electronics & Appliances,2,25,50,Tanga,Cool Dry Season (Kipupwe),62500,125000,0,M-Pesa,Imported
+883,2023-05-09,CUST883,Male,40,Electronics & Appliances,1,500,500,Arusha,Long Rainy Season (Masika),1250000,1250000,0,Cash,Imported
+884,2023-04-29,CUST884,Female,26,Clothing & Mitumba,2,30,60,Zanzibar City,Long Rainy Season (Masika),75000,150000,0,Cash,Second-hand Import
+885,2023-03-03,CUST885,Female,52,Clothing & Mitumba,4,30,120,Tabora,Long Rainy Season (Masika),75000,300000,0,Tigo Pesa,Second-hand Import
+886,2023-04-09,CUST886,Male,37,Electronics & Appliances,3,300,900,Mbeya,Long Rainy Season (Masika),750000,2250000,0,Cash,Imported
+887,2023-06-11,CUST887,Male,59,Clothing & Mitumba,4,25,100,Morogoro,Cool Dry Season (Kipupwe),62500,250000,0,M-Pesa,Second-hand Import
+888,2023-03-03,CUST888,Female,52,Electronics & Appliances,4,25,100,Tabora,Long Rainy Season (Masika),62500,250000,0,Cash,Imported
+889,2023-10-02,CUST889,Female,35,Electronics & Appliances,1,50,50,Arusha,Short Rainy Season (Vuli),125000,125000,0,Cash,Imported
+890,2023-12-20,CUST890,Male,34,Electronics & Appliances,2,25,50,Zanzibar City,Dry Season (Kaskazini),62500,125000,0,Cash,Imported
+891,2023-04-05,CUST891,Male,41,Electronics & Appliances,3,300,900,Arusha,Long Rainy Season (Masika),750000,2250000,0,Tigo Pesa,Local
+892,2023-04-09,CUST892,Male,20,Electronics & Appliances,1,50,50,Dodoma,Long Rainy Season (Masika),125000,125000,0,Airtel Money,Imported
+893,2023-04-21,CUST893,Male,49,Electronics & Appliances,1,50,50,Dar es Salaam,Long Rainy Season (Masika),125000,125000,0,Tigo Pesa,Imported
+894,2023-09-05,CUST894,Male,52,Electronics & Appliances,1,30,30,Mbeya,Short Rainy Season (Vuli),75000,75000,0,Cash,Imported
+895,2023-05-22,CUST895,Female,55,Clothing & Mitumba,4,30,120,Moshi,Long Rainy Season (Masika),75000,300000,0,M-Pesa,Second-hand Import
+896,2023-10-29,CUST896,Female,30,Electronics & Appliances,2,25,50,Dar es Salaam,Short Rainy Season (Vuli),62500,125000,0,Cash,Imported
+897,2023-09-26,CUST897,Female,64,Electronics & Appliances,2,50,100,Moshi,Short Rainy Season (Vuli),125000,250000,0,Cash,Imported
+898,2023-11-02,CUST898,Female,42,Clothing & Mitumba,3,30,90,Zanzibar City,Short Rainy Season (Vuli),75000,225000,0,Airtel Money,Second-hand Import
+899,2023-05-25,CUST899,Male,26,Clothing & Mitumba,2,300,600,Tanga,Long Rainy Season (Masika),750000,1500000,0,Cash,Second-hand Import
+900,2023-02-21,CUST900,Male,21,Clothing & Mitumba,2,30,60,Morogoro,Dry Season (Kaskazini),75000,150000,0,Cash,Second-hand Import
+901,2023-04-10,CUST901,Male,31,Electronics & Appliances,1,30,30,Mwanza,Long Rainy Season (Masika),75000,75000,0,Cash,Imported
+902,2023-06-01,CUST902,Female,54,Cosmetics & Skin Care,1,50,50,Dar es Salaam,Cool Dry Season (Kipupwe),125000,125000,0,Cash,Imported
+903,2023-04-27,CUST903,Female,51,Cosmetics & Skin Care,4,50,200,Mbeya,Long Rainy Season (Masika),125000,500000,0,Cash,Imported
+904,2023-07-04,CUST904,Male,28,Clothing & Mitumba,1,500,500,Arusha,Cool Dry Season (Kipupwe),1250000,1250000,0,M-Pesa,Second-hand Import
+905,2023-04-02,CUST905,Male,58,Cosmetics & Skin Care,1,300,300,Mbeya,Long Rainy Season (Masika),750000,750000,0,M-Pesa,Imported
+906,2023-06-04,CUST906,Female,20,Clothing & Mitumba,1,50,50,Zanzibar City,Cool Dry Season (Kipupwe),125000,125000,0,Airtel Money,Second-hand Import
+907,2023-01-08,CUST907,Female,45,Electronics & Appliances,1,25,25,Moshi,Dry Season (Kaskazini),62500,62500,0,Tigo Pesa,Imported
+908,2023-12-29,CUST908,Male,46,Cosmetics & Skin Care,4,300,1200,Arusha,Dry Season (Kaskazini),750000,3000000,0,Cash,Local
+909,2023-10-01,CUST909,Male,26,Electronics & Appliances,1,300,300,Mwanza,Short Rainy Season (Vuli),750000,750000,0,Cash,Imported
+910,2023-03-06,CUST910,Female,20,Cosmetics & Skin Care,3,50,150,Mwanza,Long Rainy Season (Masika),125000,375000,0,Cash,Local
+911,2023-05-21,CUST911,Male,42,Electronics & Appliances,3,300,900,Dar es Salaam,Long Rainy Season (Masika),750000,2250000,0,M-Pesa,Imported
+912,2023-01-24,CUST912,Male,51,Cosmetics & Skin Care,3,50,150,Zanzibar City,Dry Season (Kaskazini),125000,375000,0,Cash,Imported
+913,2023-01-28,CUST913,Male,29,Electronics & Appliances,3,30,90,Tanga,Dry Season (Kaskazini),75000,225000,0,M-Pesa,Imported
+914,2023-10-11,CUST914,Female,59,Electronics & Appliances,1,500,500,Zanzibar City,Short Rainy Season (Vuli),1250000,1250000,0,M-Pesa,Imported
+915,2023-05-30,CUST915,Female,26,Cosmetics & Skin Care,3,30,90,Moshi,Long Rainy Season (Masika),75000,225000,0,M-Pesa,Local
+916,2023-12-24,CUST916,Female,32,Electronics & Appliances,1,50,50,Mbeya,Dry Season (Kaskazini),125000,125000,0,M-Pesa,Imported
+917,2023-03-06,CUST917,Female,57,Electronics & Appliances,4,50,200,Mwanza,Long Rainy Season (Masika),125000,500000,0,Cash,Imported
+918,2023-11-23,CUST918,Female,42,Electronics & Appliances,3,30,90,Mbeya,Short Rainy Season (Vuli),75000,225000,0,Airtel Money,Imported
+919,2023-09-09,CUST919,Female,22,Cosmetics & Skin Care,2,25,50,Mbeya,Short Rainy Season (Vuli),62500,125000,0,Tigo Pesa,Imported
+920,2023-02-22,CUST920,Female,28,Cosmetics & Skin Care,3,25,75,Mbeya,Dry Season (Kaskazini),62500,187500,0,Cash,Imported
+921,2023-01-07,CUST921,Male,51,Electronics & Appliances,3,25,75,Mwanza,Dry Season (Kaskazini),62500,187500,0,Airtel Money,Imported
+922,2023-10-21,CUST922,Male,41,Electronics & Appliances,1,50,50,Tabora,Short Rainy Season (Vuli),125000,125000,0,M-Pesa,Imported
+923,2023-05-26,CUST923,Male,32,Cosmetics & Skin Care,3,300,900,Dodoma,Long Rainy Season (Masika),750000,2250000,0,Airtel Money,Local
+924,2023-08-29,CUST924,Male,55,Cosmetics & Skin Care,2,50,100,Moshi,Cool Dry Season (Kipupwe),125000,250000,0,Tigo Pesa,Imported
+925,2023-09-03,CUST925,Male,25,Electronics & Appliances,1,300,300,Tabora,Short Rainy Season (Vuli),750000,750000,0,M-Pesa,Imported
+926,2023-08-14,CUST926,Male,22,Electronics & Appliances,1,30,30,Moshi,Cool Dry Season (Kipupwe),75000,75000,0,Cash,Imported
+927,2023-06-24,CUST927,Male,43,Electronics & Appliances,4,500,2000,Arusha,Cool Dry Season (Kipupwe),1250000,5000000,0,Cash,Imported
+928,2023-04-05,CUST928,Female,35,Clothing & Mitumba,4,300,1200,Zanzibar City,Long Rainy Season (Masika),750000,3000000,0,M-Pesa,Second-hand Import
+929,2023-01-27,CUST929,Female,23,Cosmetics & Skin Care,3,25,75,Zanzibar City,Dry Season (Kaskazini),62500,187500,0,M-Pesa,Imported
+930,2023-05-10,CUST930,Male,54,Clothing & Mitumba,4,50,200,Morogoro,Long Rainy Season (Masika),125000,500000,0,Cash,Second-hand Import
+931,2023-09-02,CUST931,Male,30,Cosmetics & Skin Care,4,30,120,Zanzibar City,Short Rainy Season (Vuli),75000,300000,0,Cash,Imported
+932,2023-02-28,CUST932,Female,45,Cosmetics & Skin Care,4,25,100,Mwanza,Dry Season (Kaskazini),62500,250000,0,Tigo Pesa,Imported
+933,2023-02-03,CUST933,Male,22,Cosmetics & Skin Care,1,30,30,Tanga,Dry Season (Kaskazini),75000,75000,0,Card,Local
+934,2023-07-25,CUST934,Male,30,Cosmetics & Skin Care,1,500,500,Dar es Salaam,Cool Dry Season (Kipupwe),1250000,1250000,0,M-Pesa,Imported
+935,2023-09-09,CUST935,Female,34,Cosmetics & Skin Care,1,50,50,Morogoro,Short Rainy Season (Vuli),125000,125000,0,Cash,Imported
+936,2023-02-07,CUST936,Male,57,Cosmetics & Skin Care,4,50,200,Dar es Salaam,Dry Season (Kaskazini),125000,500000,0,Cash,Local
+937,2023-10-23,CUST937,Female,62,Cosmetics & Skin Care,1,500,500,Moshi,Short Rainy Season (Vuli),1250000,1250000,0,Cash,Local
+938,2023-11-19,CUST938,Male,49,Clothing & Mitumba,4,50,200,Dar es Salaam,Short Rainy Season (Vuli),125000,500000,0,Airtel Money,Second-hand Import
+939,2023-12-18,CUST939,Female,46,Electronics & Appliances,1,300,300,Dar es Salaam,Dry Season (Kaskazini),750000,750000,0,Cash,Imported
+940,2023-01-28,CUST940,Female,20,Electronics & Appliances,1,30,30,Morogoro,Dry Season (Kaskazini),75000,75000,0,M-Pesa,Imported
+941,2023-03-19,CUST941,Female,57,Clothing & Mitumba,2,25,50,Arusha,Long Rainy Season (Masika),62500,125000,0,Cash,Second-hand Import
+942,2023-03-18,CUST942,Male,51,Clothing & Mitumba,3,500,1500,Mbeya,Long Rainy Season (Masika),1250000,3750000,0,M-Pesa,Second-hand Import
+943,2023-10-16,CUST943,Female,57,Clothing & Mitumba,4,300,1200,Zanzibar City,Short Rainy Season (Vuli),750000,3000000,0,M-Pesa,Second-hand Import
+944,2023-06-05,CUST944,Male,44,Clothing & Mitumba,2,25,50,Zanzibar City,Cool Dry Season (Kipupwe),62500,125000,0,Tigo Pesa,Second-hand Import
+945,2023-02-13,CUST945,Male,30,Cosmetics & Skin Care,1,25,25,Mwanza,Dry Season (Kaskazini),62500,62500,0,Cash,Imported
+946,2023-05-08,CUST946,Male,62,Electronics & Appliances,4,500,2000,Morogoro,Long Rainy Season (Masika),1250000,5000000,0,Cash,Imported
+947,2023-03-02,CUST947,Male,50,Cosmetics & Skin Care,1,300,300,Mwanza,Long Rainy Season (Masika),750000,750000,0,Cash,Local
+948,2023-10-13,CUST948,Female,23,Electronics & Appliances,3,25,75,Tanga,Short Rainy Season (Vuli),62500,187500,0,Airtel Money,Imported
+949,2023-08-02,CUST949,Female,41,Electronics & Appliances,2,25,50,Tanga,Cool Dry Season (Kipupwe),62500,125000,0,Airtel Money,Imported
+950,2023-11-07,CUST950,Male,36,Clothing & Mitumba,3,300,900,Mwanza,Short Rainy Season (Vuli),750000,2250000,0,M-Pesa,Second-hand Import
+951,2023-11-02,CUST951,Male,33,Cosmetics & Skin Care,2,50,100,Morogoro,Short Rainy Season (Vuli),125000,250000,0,M-Pesa,Local
+952,2023-11-13,CUST952,Female,57,Clothing & Mitumba,1,25,25,Mwanza,Short Rainy Season (Vuli),62500,62500,0,M-Pesa,Second-hand Import
+953,2023-04-26,CUST953,Male,45,Cosmetics & Skin Care,3,30,90,Zanzibar City,Long Rainy Season (Masika),75000,225000,1,Cash,Imported
+954,2023-09-25,CUST954,Female,50,Electronics & Appliances,3,300,900,Tabora,Short Rainy Season (Vuli),750000,2250000,0,Airtel Money,Imported
+955,2023-07-14,CUST955,Male,58,Clothing & Mitumba,1,25,25,Dodoma,Cool Dry Season (Kipupwe),62500,62500,0,M-Pesa,Second-hand Import
+956,2023-08-19,CUST956,Male,30,Clothing & Mitumba,3,500,1500,Dar es Salaam,Cool Dry Season (Kipupwe),1250000,3750000,0,Cash,Second-hand Import
+957,2023-08-15,CUST957,Female,60,Electronics & Appliances,4,30,120,Dodoma,Cool Dry Season (Kipupwe),75000,300000,0,M-Pesa,Imported
+958,2023-06-02,CUST958,Male,62,Electronics & Appliances,2,25,50,Morogoro,Cool Dry Season (Kipupwe),62500,125000,0,Cash,Local
+959,2023-10-29,CUST959,Female,42,Electronics & Appliances,2,30,60,Dodoma,Short Rainy Season (Vuli),75000,150000,0,Cash,Imported
+960,2023-08-08,CUST960,Male,59,Clothing & Mitumba,2,30,60,Tanga,Cool Dry Season (Kipupwe),75000,150000,0,Tigo Pesa,Second-hand Import
+961,2023-06-06,CUST961,Male,53,Cosmetics & Skin Care,4,50,200,Moshi,Cool Dry Season (Kipupwe),125000,500000,0,Cash,Local
+962,2023-10-19,CUST962,Male,44,Clothing & Mitumba,2,30,60,Dar es Salaam,Short Rainy Season (Vuli),75000,150000,0,M-Pesa,Second-hand Import
+963,2023-11-14,CUST963,Female,55,Cosmetics & Skin Care,1,50,50,Mbeya,Short Rainy Season (Vuli),125000,125000,0,Cash,Imported
+964,2023-01-31,CUST964,Male,24,Clothing & Mitumba,3,300,900,Morogoro,Dry Season (Kaskazini),750000,2250000,0,Cash,Second-hand Import
+965,2023-11-09,CUST965,Male,22,Clothing & Mitumba,4,50,200,Dar es Salaam,Short Rainy Season (Vuli),125000,500000,0,Cash,Second-hand Import
+966,2023-02-20,CUST966,Male,60,Electronics & Appliances,2,500,1000,Dodoma,Dry Season (Kaskazini),1250000,2500000,0,Cash,Imported
+967,2023-04-17,CUST967,Male,62,Cosmetics & Skin Care,1,25,25,Tanga,Long Rainy Season (Masika),62500,62500,0,Tigo Pesa,Imported
+968,2023-11-17,CUST968,Female,48,Clothing & Mitumba,3,300,900,Arusha,Short Rainy Season (Vuli),750000,2250000,0,Cash,Second-hand Import
+969,2023-04-19,CUST969,Female,40,Clothing & Mitumba,3,300,900,Tabora,Long Rainy Season (Masika),750000,2250000,0,M-Pesa,Second-hand Import
+970,2023-05-16,CUST970,Male,59,Electronics & Appliances,4,500,2000,Mbeya,Long Rainy Season (Masika),1250000,5000000,0,M-Pesa,Imported
+971,2023-12-05,CUST971,Female,27,Electronics & Appliances,4,50,200,Tabora,Dry Season (Kaskazini),125000,500000,0,M-Pesa,Imported
+972,2023-02-11,CUST972,Male,49,Cosmetics & Skin Care,4,25,100,Dar es Salaam,Dry Season (Kaskazini),62500,250000,0,Airtel Money,Imported
+973,2023-03-22,CUST973,Male,60,Clothing & Mitumba,1,50,50,Tanga,Long Rainy Season (Masika),125000,125000,0,Tigo Pesa,Second-hand Import
+974,2023-05-03,CUST974,Male,47,Cosmetics & Skin Care,1,30,30,Tanga,Long Rainy Season (Masika),75000,75000,0,Cash,Local
+975,2023-03-30,CUST975,Female,56,Clothing & Mitumba,4,50,200,Dodoma,Long Rainy Season (Masika),125000,500000,0,Cash,Second-hand Import
+976,2023-10-10,CUST976,Female,48,Cosmetics & Skin Care,2,300,600,Zanzibar City,Short Rainy Season (Vuli),750000,1500000,0,Cash,Local
+977,2023-02-08,CUST977,Female,35,Electronics & Appliances,3,25,75,Dodoma,Dry Season (Kaskazini),62500,187500,0,M-Pesa,Local
+978,2023-03-22,CUST978,Female,53,Clothing & Mitumba,3,50,150,Zanzibar City,Long Rainy Season (Masika),125000,375000,0,Cash,Second-hand Import
+979,2023-01-02,CUST979,Female,19,Cosmetics & Skin Care,1,25,25,Zanzibar City,Dry Season (Kaskazini),62500,62500,0,M-Pesa,Imported
+980,2023-07-29,CUST980,Female,31,Electronics & Appliances,3,25,75,Mbeya,Cool Dry Season (Kipupwe),62500,187500,0,M-Pesa,Imported
+981,2023-08-19,CUST981,Female,30,Electronics & Appliances,2,30,60,Dodoma,Cool Dry Season (Kipupwe),75000,150000,0,Cash,Imported
+982,2023-12-19,CUST982,Female,46,Cosmetics & Skin Care,3,30,90,Arusha,Dry Season (Kaskazini),75000,225000,0,Tigo Pesa,Local
+983,2023-11-01,CUST983,Female,29,Clothing & Mitumba,1,300,300,Mwanza,Short Rainy Season (Vuli),750000,750000,0,Cash,Second-hand Import
+984,2023-08-29,CUST984,Male,56,Clothing & Mitumba,1,500,500,Mwanza,Cool Dry Season (Kipupwe),1250000,1250000,0,Cash,Second-hand Import
+985,2023-05-30,CUST985,Female,19,Electronics & Appliances,2,25,50,Dodoma,Long Rainy Season (Masika),62500,125000,0,Tigo Pesa,Local
+986,2023-01-17,CUST986,Female,49,Clothing & Mitumba,2,500,1000,Dodoma,Dry Season (Kaskazini),1250000,2500000,0,M-Pesa,Second-hand Import
+987,2023-04-29,CUST987,Female,30,Clothing & Mitumba,3,300,900,Tabora,Long Rainy Season (Masika),750000,2250000,0,M-Pesa,Second-hand Import
+988,2023-05-28,CUST988,Female,63,Clothing & Mitumba,3,25,75,Mbeya,Long Rainy Season (Masika),62500,187500,0,M-Pesa,Second-hand Import
+989,2023-12-28,CUST989,Female,44,Electronics & Appliances,1,25,25,Dodoma,Dry Season (Kaskazini),62500,62500,0,Cash,Imported
+990,2023-05-25,CUST990,Female,58,Cosmetics & Skin Care,2,500,1000,Tabora,Long Rainy Season (Masika),1250000,2500000,0,Tigo Pesa,Local
+991,2023-12-26,CUST991,Female,34,Clothing & Mitumba,2,50,100,Zanzibar City,Dry Season (Kaskazini),125000,250000,1,Tigo Pesa,Second-hand Import
+992,2023-08-21,CUST992,Female,57,Electronics & Appliances,2,30,60,Tanga,Cool Dry Season (Kipupwe),75000,150000,0,M-Pesa,Imported
+993,2023-02-06,CUST993,Female,48,Electronics & Appliances,3,50,150,Tanga,Dry Season (Kaskazini),125000,375000,0,Cash,Imported
+994,2023-12-18,CUST994,Female,51,Cosmetics & Skin Care,2,500,1000,Zanzibar City,Dry Season (Kaskazini),1250000,2500000,0,M-Pesa,Imported
+995,2023-04-30,CUST995,Female,41,Clothing & Mitumba,1,30,30,Morogoro,Long Rainy Season (Masika),75000,75000,0,Cash,Second-hand Import
+996,2023-05-16,CUST996,Male,62,Clothing & Mitumba,1,50,50,Tabora,Long Rainy Season (Masika),125000,125000,0,Cash,Second-hand Import
+997,2023-11-17,CUST997,Male,52,Cosmetics & Skin Care,3,30,90,Tabora,Short Rainy Season (Vuli),75000,225000,0,Airtel Money,Local
+998,2023-10-29,CUST998,Female,23,Cosmetics & Skin Care,4,25,100,Zanzibar City,Short Rainy Season (Vuli),62500,250000,0,Cash,Imported
+999,2023-12-05,CUST999,Female,36,Electronics & Appliances,3,50,150,Arusha,Dry Season (Kaskazini),125000,375000,0,Card,Local
+1000,2023-04-12,CUST1000,Male,47,Electronics & Appliances,4,30,120,Moshi,Long Rainy Season (Masika),75000,300000,0,M-Pesa,Imported
